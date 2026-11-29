@@ -4,7 +4,7 @@
   "shortName": "MotoGP",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-11-29T14:32:10.125Z",
+  "syncedAt": "2026-11-29T16:32:09.543Z",
   "source": {
     "name": "motogp.com results",
     "url": "https://www.motogp.com/en/gp-results"
@@ -135203,8 +135203,324 @@
           "name": "Race",
           "startUtc": "2026-11-29T13:00:00.000Z",
           "endUtc": null,
-          "status": "live",
-          "results": null
+          "status": "finished",
+          "results": [
+            {
+              "pos": 1,
+              "number": 25,
+              "name": "Raul Fernandez",
+              "team": "SuperFile Trackhouse MotoGP Team",
+              "make": "Aprilia",
+              "cls": null,
+              "laps": 27,
+              "time": "40:46.900",
+              "gap": null,
+              "interval": null,
+              "bestLap": null,
+              "points": 25,
+              "status": null
+            },
+            {
+              "pos": 2,
+              "number": 93,
+              "name": "Marc Marquez",
+              "team": "Ducati Lenovo Team",
+              "make": "Ducati",
+              "cls": null,
+              "laps": 27,
+              "time": "40:49.100",
+              "gap": "2.200",
+              "interval": null,
+              "bestLap": null,
+              "points": 20,
+              "status": null
+            },
+            {
+              "pos": 3,
+              "number": 37,
+              "name": "Pedro Acosta",
+              "team": "Red Bull KTM Factory Racing",
+              "make": "KTM",
+              "cls": null,
+              "laps": 27,
+              "time": "40:49.318",
+              "gap": "2.418",
+              "interval": null,
+              "bestLap": null,
+              "points": 16,
+              "status": null
+            },
+            {
+              "pos": 4,
+              "number": 72,
+              "name": "Marco Bezzecchi",
+              "team": "Aprilia Racing",
+              "make": "Aprilia",
+              "cls": null,
+              "laps": 27,
+              "time": "40:50.560",
+              "gap": "3.660",
+              "interval": null,
+              "bestLap": null,
+              "points": 13,
+              "status": null
+            },
+            {
+              "pos": 5,
+              "number": 89,
+              "name": "Jorge Martin",
+              "team": "Aprilia Racing",
+              "make": "Aprilia",
+              "cls": null,
+              "laps": 27,
+              "time": "40:54.455",
+              "gap": "7.555",
+              "interval": null,
+              "bestLap": null,
+              "points": 11,
+              "status": null
+            },
+            {
+              "pos": 6,
+              "number": 79,
+              "name": "Ai Ogura",
+              "team": "SuperFile Trackhouse MotoGP Team",
+              "make": "Aprilia",
+              "cls": null,
+              "laps": 27,
+              "time": "40:57.209",
+              "gap": "10.309",
+              "interval": null,
+              "bestLap": null,
+              "points": 10,
+              "status": null
+            },
+            {
+              "pos": 7,
+              "number": 54,
+              "name": "Fermin Aldeguer",
+              "team": "BK8 Gresini Racing MotoGP",
+              "make": "Ducati",
+              "cls": null,
+              "laps": 27,
+              "time": "40:58.587",
+              "gap": "11.687",
+              "interval": null,
+              "bestLap": null,
+              "points": 9,
+              "status": null
+            },
+            {
+              "pos": 8,
+              "number": 23,
+              "name": "Enea Bastianini",
+              "team": "Red Bull KTM Tech3",
+              "make": "KTM",
+              "cls": null,
+              "laps": 27,
+              "time": "41:03.174",
+              "gap": "16.274",
+              "interval": null,
+              "bestLap": null,
+              "points": 8,
+              "status": null
+            },
+            {
+              "pos": 9,
+              "number": 49,
+              "name": "Fabio Di Giannantonio",
+              "team": "Pertamina Enduro VR46 Racing Team",
+              "make": "Ducati",
+              "cls": null,
+              "laps": 27,
+              "time": "41:05.493",
+              "gap": "18.593",
+              "interval": null,
+              "bestLap": null,
+              "points": 7,
+              "status": null
+            },
+            {
+              "pos": 10,
+              "number": 36,
+              "name": "Joan Mir",
+              "team": "Honda HRC Castrol",
+              "make": "Honda",
+              "cls": null,
+              "laps": 27,
+              "time": "41:07.208",
+              "gap": "20.308",
+              "interval": null,
+              "bestLap": null,
+              "points": 6,
+              "status": null
+            },
+            {
+              "pos": 11,
+              "number": 44,
+              "name": "Pol Espargaro",
+              "team": "Red Bull KTM Tech3",
+              "make": "KTM",
+              "cls": null,
+              "laps": 27,
+              "time": "41:10.444",
+              "gap": "23.544",
+              "interval": null,
+              "bestLap": null,
+              "points": 5,
+              "status": null
+            },
+            {
+              "pos": 12,
+              "number": 11,
+              "name": "Diogo Moreira",
+              "team": "Pro Honda LCR",
+              "make": "Honda",
+              "cls": null,
+              "laps": 27,
+              "time": "41:11.171",
+              "gap": "24.271",
+              "interval": null,
+              "bestLap": null,
+              "points": 4,
+              "status": null
+            },
+            {
+              "pos": 13,
+              "number": 5,
+              "name": "Johann Zarco",
+              "team": "Castrol Honda LCR",
+              "make": "Honda",
+              "cls": null,
+              "laps": 27,
+              "time": "41:11.587",
+              "gap": "24.687",
+              "interval": null,
+              "bestLap": null,
+              "points": 3,
+              "status": null
+            },
+            {
+              "pos": 14,
+              "number": 20,
+              "name": "Fabio Quartararo",
+              "team": "Monster Energy Yamaha MotoGP Team",
+              "make": "Yamaha",
+              "cls": null,
+              "laps": 27,
+              "time": "41:11.676",
+              "gap": "24.776",
+              "interval": null,
+              "bestLap": null,
+              "points": 2,
+              "status": null
+            },
+            {
+              "pos": 15,
+              "number": 10,
+              "name": "Luca Marini",
+              "team": "Honda HRC Castrol",
+              "make": "Honda",
+              "cls": null,
+              "laps": 27,
+              "time": "41:15.210",
+              "gap": "28.310",
+              "interval": null,
+              "bestLap": null,
+              "points": 1,
+              "status": null
+            },
+            {
+              "pos": 16,
+              "number": 21,
+              "name": "Franco Morbidelli",
+              "team": "Pertamina Enduro VR46 Racing Team",
+              "make": "Ducati",
+              "cls": null,
+              "laps": 27,
+              "time": "41:19.948",
+              "gap": "33.048",
+              "interval": null,
+              "bestLap": null,
+              "points": 0,
+              "status": null
+            },
+            {
+              "pos": 17,
+              "number": 33,
+              "name": "Brad Binder",
+              "team": "Red Bull KTM Factory Racing",
+              "make": "KTM",
+              "cls": null,
+              "laps": 27,
+              "time": "41:23.066",
+              "gap": "36.166",
+              "interval": null,
+              "bestLap": null,
+              "points": 0,
+              "status": null
+            },
+            {
+              "pos": 18,
+              "number": 42,
+              "name": "Alex Rins",
+              "team": "Monster Energy Yamaha MotoGP Team",
+              "make": "Yamaha",
+              "cls": null,
+              "laps": 27,
+              "time": "41:29.880",
+              "gap": "42.980",
+              "interval": null,
+              "bestLap": null,
+              "points": 0,
+              "status": null
+            },
+            {
+              "pos": 19,
+              "number": 47,
+              "name": "Augusto Fernandez",
+              "team": "Prima Pramac Yamaha MotoGP",
+              "make": "Yamaha",
+              "cls": null,
+              "laps": 27,
+              "time": "41:30.220",
+              "gap": "43.320",
+              "interval": null,
+              "bestLap": null,
+              "points": 0,
+              "status": null
+            },
+            {
+              "pos": 20,
+              "number": 43,
+              "name": "Jack Miller",
+              "team": "Prima Pramac Yamaha MotoGP",
+              "make": "Yamaha",
+              "cls": null,
+              "laps": 27,
+              "time": "41:45.264",
+              "gap": "58.364",
+              "interval": null,
+              "bestLap": null,
+              "points": 0,
+              "status": null
+            },
+            {
+              "pos": null,
+              "number": 27,
+              "name": "Iker Lecuona",
+              "team": "Ducati Lenovo Team",
+              "make": "Ducati",
+              "cls": null,
+              "laps": 5,
+              "time": "08:30.404",
+              "gap": null,
+              "interval": null,
+              "bestLap": null,
+              "points": 0,
+              "status": "Not classified"
+            }
+          ]
         },
         {
           "id": "b612c666-dbe6-4d2e-b161-d7390eb45acf",
@@ -139782,7 +140098,7 @@
           "number": 18,
           "team": "LIQUI MOLY Dynavolt Intact GP",
           "make": "Kalex",
-          "points": 297.5,
+          "points": 302.5,
           "wins": 5
         },
         {
@@ -139791,7 +140107,7 @@
           "number": 28,
           "team": "BLU CRU Pramac Yamaha Moto2",
           "make": "Boscoscuro",
-          "points": 295,
+          "points": 302,
           "wins": 4
         },
         {
@@ -139836,11 +140152,20 @@
           "number": 12,
           "team": "OnlyFans American Racing Team",
           "make": "Kalex",
-          "points": 167,
+          "points": 170,
           "wins": 1
         },
         {
           "pos": 8,
+          "name": "Celestino Vietti",
+          "number": 13,
+          "team": "BETA Tools SpeedRS Team",
+          "make": "Boscoscuro",
+          "points": 156,
+          "wins": 0
+        },
+        {
+          "pos": 9,
           "name": "Alonso Lopez",
           "number": 21,
           "team": "ITALJET Gresini Moto2",
@@ -139849,21 +140174,12 @@
           "wins": 1
         },
         {
-          "pos": 9,
-          "name": "Celestino Vietti",
-          "number": 13,
-          "team": "BETA Tools SpeedRS Team",
-          "make": "Boscoscuro",
-          "points": 153,
-          "wins": 0
-        },
-        {
           "pos": 10,
           "name": "Daniel Muñoz",
           "number": 17,
           "team": "Italtrans Racing Team",
           "make": "Kalex",
-          "points": 128,
+          "points": 131,
           "wins": 1
         },
         {
@@ -139872,7 +140188,7 @@
           "number": 95,
           "team": "Red Bull KTM Ajo",
           "make": "Kalex",
-          "points": 112.5,
+          "points": 98.5,
           "wins": 0
         },
         {
@@ -139881,7 +140197,7 @@
           "number": 11,
           "team": "KLINT Racing Team",
           "make": "Forward",
-          "points": 110,
+          "points": 95,
           "wins": 0
         },
         {
@@ -139890,7 +140206,7 @@
           "number": 14,
           "team": "REDS Fantic Racing",
           "make": "Kalex",
-          "points": 85.5,
+          "points": 88.5,
           "wins": 0
         },
         {
@@ -139899,7 +140215,7 @@
           "number": 99,
           "team": "Italtrans Racing Team",
           "make": "Kalex",
-          "points": 72,
+          "points": 75,
           "wins": 0
         },
         {
@@ -139908,7 +140224,7 @@
           "number": 7,
           "team": "REDS Fantic Racing",
           "make": "Kalex",
-          "points": 65,
+          "points": 68,
           "wins": 0
         },
         {
@@ -139917,7 +140233,7 @@
           "number": 98,
           "team": "Red Bull KTM Ajo",
           "make": "Kalex",
-          "points": 65,
+          "points": 56,
           "wins": 0
         },
         {
@@ -139926,7 +140242,7 @@
           "number": 53,
           "team": "ELF Marc VDS Racing Team",
           "make": "Boscoscuro",
-          "points": 49.5,
+          "points": 51.5,
           "wins": 0
         },
         {
@@ -139944,25 +140260,25 @@
           "number": 32,
           "team": "BETA Tools SpeedRS Team",
           "make": "Boscoscuro",
-          "points": 37,
+          "points": 40,
           "wins": 0
         },
         {
           "pos": 20,
+          "name": "Angel Piqueras",
+          "number": 36,
+          "team": "QJMOTOR - MSI",
+          "make": "Kalex",
+          "points": 27,
+          "wins": 0
+        },
+        {
+          "pos": 21,
           "name": "Ayumu Sasaki",
           "number": 71,
           "team": "Momoven Idrofoglia RW Racing Team",
           "make": "Kalex",
           "points": 26,
-          "wins": 0
-        },
-        {
-          "pos": 21,
-          "name": "Angel Piqueras",
-          "number": 36,
-          "team": "QJMOTOR - MSI",
-          "make": "Kalex",
-          "points": 25,
           "wins": 0
         },
         {
@@ -139976,20 +140292,20 @@
         },
         {
           "pos": 23,
+          "name": "Aron Canet",
+          "number": 44,
+          "team": "ELF Marc VDS Racing Team",
+          "make": "Boscoscuro",
+          "points": 20.5,
+          "wins": 0
+        },
+        {
+          "pos": 24,
           "name": "Zonta Vd Goorbergh",
           "number": 84,
           "team": "Momoven Idrofoglia RW Racing Team",
           "make": "Kalex",
           "points": 20,
-          "wins": 0
-        },
-        {
-          "pos": 24,
-          "name": "Aron Canet",
-          "number": 44,
-          "team": "ELF Marc VDS Racing Team",
-          "make": "Boscoscuro",
-          "points": 19.5,
           "wins": 0
         },
         {
@@ -140057,19 +140373,19 @@
         },
         {
           "pos": 32,
-          "name": "Dennis Foggia",
-          "number": 8,
-          "team": "BETA Tools SpeedRS Team",
-          "make": "Boscoscuro",
+          "name": "Matteo Ferrari",
+          "number": 23,
+          "team": "ITALJET Gresini Moto2",
+          "make": "Kalex",
           "points": 0,
           "wins": 0
         },
         {
           "pos": 33,
-          "name": "Matteo Ferrari",
-          "number": 23,
-          "team": "ITALJET Gresini Moto2",
-          "make": "Kalex",
+          "name": "Dennis Foggia",
+          "number": 8,
+          "team": "BETA Tools SpeedRS Team",
+          "make": "Boscoscuro",
           "points": 0,
           "wins": 0
         },

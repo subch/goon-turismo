@@ -4,7 +4,7 @@
   "shortName": "F1",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-11-29T14:32:48.437Z",
+  "syncedAt": "2026-11-29T16:32:35.840Z",
   "source": {
     "name": "Jolpica F1 API (Ergast successor)",
     "url": "https://api.jolpi.ca/"
@@ -17607,7 +17607,7 @@
           "name": "Grand Prix",
           "startUtc": "2026-11-29T16:00:00Z",
           "endUtc": null,
-          "status": "upcoming",
+          "status": "live",
           "results": null
         }
       ]
