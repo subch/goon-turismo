@@ -4,7 +4,7 @@
   "shortName": "MotoGP",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-11-29T12:32:10.675Z",
+  "syncedAt": "2026-11-29T14:32:10.125Z",
   "source": {
     "name": "motogp.com results",
     "url": "https://www.motogp.com/en/gp-results"
@@ -135203,7 +135203,7 @@
           "name": "Race",
           "startUtc": "2026-11-29T13:00:00.000Z",
           "endUtc": null,
-          "status": "upcoming",
+          "status": "live",
           "results": null
         },
         {
@@ -139478,7 +139478,7 @@
           "number": 93,
           "team": "Ducati Lenovo Team",
           "make": "Ducati",
-          "points": 439,
+          "points": 459,
           "wins": 7
         },
         {
@@ -139487,7 +139487,7 @@
           "number": 72,
           "team": "Aprilia Racing",
           "make": "Aprilia",
-          "points": 406,
+          "points": 419,
           "wins": 7
         },
         {
@@ -139496,7 +139496,7 @@
           "number": 89,
           "team": "Aprilia Racing",
           "make": "Aprilia",
-          "points": 405,
+          "points": 416,
           "wins": 1
         },
         {
@@ -139505,7 +139505,7 @@
           "number": 37,
           "team": "Red Bull KTM Factory Racing",
           "make": "KTM",
-          "points": 318,
+          "points": 334,
           "wins": 1
         },
         {
@@ -139514,7 +139514,7 @@
           "number": 79,
           "team": "SuperFile Trackhouse MotoGP Team",
           "make": "Aprilia",
-          "points": 315,
+          "points": 325,
           "wins": 1
         },
         {
@@ -139523,7 +139523,7 @@
           "number": 49,
           "team": "Pertamina Enduro VR46 Racing Team",
           "make": "Ducati",
-          "points": 303,
+          "points": 310,
           "wins": 1
         },
         {
@@ -139532,8 +139532,8 @@
           "number": 25,
           "team": "SuperFile Trackhouse MotoGP Team",
           "make": "Aprilia",
-          "points": 283,
-          "wins": 1
+          "points": 308,
+          "wins": 2
         },
         {
           "pos": 8,
@@ -139559,7 +139559,7 @@
           "number": 23,
           "team": "Red Bull KTM Tech3",
           "make": "KTM",
-          "points": 159,
+          "points": 167,
           "wins": 0
         },
         {
@@ -139568,7 +139568,7 @@
           "number": 54,
           "team": "BK8 Gresini Racing MotoGP",
           "make": "Ducati",
-          "points": 139,
+          "points": 148,
           "wins": 0
         },
         {
@@ -139586,7 +139586,7 @@
           "number": 10,
           "team": "Honda HRC Castrol",
           "make": "Honda",
-          "points": 124,
+          "points": 125,
           "wins": 0
         },
         {
@@ -139595,7 +139595,7 @@
           "number": 20,
           "team": "Monster Energy Yamaha MotoGP Team",
           "make": "Yamaha",
-          "points": 85,
+          "points": 87,
           "wins": 0
         },
         {
@@ -139604,7 +139604,7 @@
           "number": 11,
           "team": "Pro Honda LCR",
           "make": "Honda",
-          "points": 78,
+          "points": 82,
           "wins": 0
         },
         {
@@ -139622,25 +139622,25 @@
           "number": 5,
           "team": "Castrol Honda LCR",
           "make": "Honda",
-          "points": 63,
+          "points": 66,
           "wins": 0
         },
         {
           "pos": 18,
+          "name": "Joan Mir",
+          "number": 36,
+          "team": "Honda HRC Castrol",
+          "make": "Honda",
+          "points": 39,
+          "wins": 0
+        },
+        {
+          "pos": 19,
           "name": "Jack Miller",
           "number": 43,
           "team": "Prima Pramac Yamaha MotoGP",
           "make": "Yamaha",
           "points": 34,
-          "wins": 0
-        },
-        {
-          "pos": 19,
-          "name": "Joan Mir",
-          "number": 36,
-          "team": "Honda HRC Castrol",
-          "make": "Honda",
-          "points": 33,
           "wins": 0
         },
         {
@@ -139685,7 +139685,7 @@
           "number": 44,
           "team": "Red Bull KTM Tech3",
           "make": "KTM",
-          "points": 6,
+          "points": 11,
           "wins": 0
         },
         {
