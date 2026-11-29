@@ -8304,6 +8304,22 @@
     "points": 100
   },
   {
+    "eventId": "tt-2026-11-26-fuji-international-speedway",
+    "psn": "devmotron",
+    "timeRaw": "1:40.093",
+    "timeMs": 100093,
+    "groupRank": 2,
+    "points": 89
+  },
+  {
+    "eventId": "tt-2026-11-26-fuji-international-speedway",
+    "psn": "rickiep00h",
+    "timeRaw": "1:41.283",
+    "timeMs": 101283,
+    "groupRank": 3,
+    "points": 77
+  },
+  {
     "eventId": "tt-2026-11-26-yas-marina-circuit",
     "psn": "bravemen84",
     "timeRaw": "1:39.286",
@@ -8318,6 +8334,14 @@
     "timeMs": 101033,
     "groupRank": 2,
     "points": 82
+  },
+  {
+    "eventId": "tt-2026-11-26-yas-marina-circuit",
+    "psn": "rickiep00h",
+    "timeRaw": "1:42.734",
+    "timeMs": 102734,
+    "groupRank": 3,
+    "points": 65
   },
   {
     "eventId": "winter-2024-autopolis-2024-02-14",
