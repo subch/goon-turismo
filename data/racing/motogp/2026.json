@@ -4,7 +4,7 @@
   "shortName": "MotoGP",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-11-29T22:32:08.787Z",
+  "syncedAt": "2026-11-30T00:32:09.026Z",
   "source": {
     "name": "motogp.com results",
     "url": "https://www.motogp.com/en/gp-results"
@@ -133120,9 +133120,9 @@
       "country": "Spain",
       "dateStart": "2026-11-27",
       "dateEnd": "2026-11-29",
-      "status": "live",
+      "status": "finished",
       "officialUrl": "https://www.motogp.com/en/gp-results/2026/val/motogp/rac/classification",
-      "complete": false,
+      "complete": true,
       "sessions": [
         {
           "id": "3f860f7e-8060-479e-98e9-4761ce828da9",

@@ -4,7 +4,7 @@
   "shortName": "F1",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-11-29T22:32:34.425Z",
+  "syncedAt": "2026-11-30T00:32:36.827Z",
   "source": {
     "name": "Jolpica F1 API (Ergast successor)",
     "url": "https://api.jolpi.ca/"
@@ -17225,9 +17225,9 @@
       "country": "Qatar",
       "dateStart": "2026-11-27",
       "dateEnd": "2026-11-29",
-      "status": "live",
+      "status": "finished",
       "officialUrl": "https://www.formula1.com/en/results/2026/races",
-      "complete": false,
+      "complete": true,
       "sessions": [
         {
           "id": "22-firstpractice",
