@@ -4,7 +4,7 @@
   "shortName": "MotoGP",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-11-30T12:32:08.105Z",
+  "syncedAt": "2026-11-30T14:32:08.565Z",
   "source": {
     "name": "motogp.com results",
     "url": "https://www.motogp.com/en/gp-results"
@@ -140238,7 +140238,7 @@
         },
         {
           "pos": 17,
-          "name": "Deniz öncü",
+          "name": "Deniz Öncü",
           "number": 53,
           "team": "ELF Marc VDS Racing Team",
           "make": "Boscoscuro",
