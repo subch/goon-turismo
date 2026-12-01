@@ -22,8 +22,8 @@
         "garage_count": 629,
         "collection_progress": "100%",
         "total_credits": 853584335,
-        "play_time_readable": "1,229h 33m",
-        "distance_km": "154,560.8"
+        "play_time_readable": "1,229h 47m",
+        "distance_km": "154,587.5"
       }
     }
   },
@@ -296,9 +296,9 @@
       "sr": "S",
       "countryCode": "US",
       "stats": {
-        "dr_points": 5949,
-        "dr_ratio": 0.32483,
-        "total_races": 848,
+        "dr_points": 5577,
+        "dr_ratio": 0.26283,
+        "total_races": 849,
         "victories": 24,
         "poles": 21,
         "fastest_laps": 20,
@@ -308,8 +308,8 @@
         "garage_count": 506,
         "collection_progress": "100%",
         "total_credits": 782747550,
-        "play_time_readable": "1,566h 39m",
-        "distance_km": "197,296.8"
+        "play_time_readable": "1,567h 52m",
+        "distance_km": "197,431.2"
       }
     }
   },
