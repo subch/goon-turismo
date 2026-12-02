@@ -8281,10 +8281,18 @@
   },
   {
     "eventId": "tt-2026-11-19-tokyo-expressway-central-counterclockwise",
+    "psn": "superpharts",
+    "timeRaw": "1:26.574",
+    "timeMs": 86574,
+    "groupRank": 4,
+    "points": 56
+  },
+  {
+    "eventId": "tt-2026-11-19-tokyo-expressway-central-counterclockwise",
     "psn": "devmotron",
     "timeRaw": "1:28.030",
     "timeMs": 88030,
-    "groupRank": 4,
+    "groupRank": 5,
     "points": 39
   },
   {
@@ -8292,7 +8300,7 @@
     "psn": "rickiep00h",
     "timeRaw": "1:32.070",
     "timeMs": 92070,
-    "groupRank": 5,
+    "groupRank": 6,
     "points": -10
   },
   {
@@ -8305,10 +8313,18 @@
   },
   {
     "eventId": "tt-2026-11-26-fuji-international-speedway",
+    "psn": "empire_of_ravens",
+    "timeRaw": "1:39.579",
+    "timeMs": 99579,
+    "groupRank": 2,
+    "points": 94
+  },
+  {
+    "eventId": "tt-2026-11-26-fuji-international-speedway",
     "psn": "devmotron",
     "timeRaw": "1:40.093",
     "timeMs": 100093,
-    "groupRank": 2,
+    "groupRank": 3,
     "points": 89
   },
   {
@@ -8316,7 +8332,7 @@
     "psn": "rickiep00h",
     "timeRaw": "1:41.283",
     "timeMs": 101283,
-    "groupRank": 3,
+    "groupRank": 4,
     "points": 77
   },
   {
