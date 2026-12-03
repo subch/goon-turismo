@@ -8353,10 +8353,18 @@
   },
   {
     "eventId": "tt-2026-11-26-yas-marina-circuit",
+    "psn": "superpharts",
+    "timeRaw": "1:41.098",
+    "timeMs": 101098,
+    "groupRank": 3,
+    "points": 82
+  },
+  {
+    "eventId": "tt-2026-11-26-yas-marina-circuit",
     "psn": "rickiep00h",
     "timeRaw": "1:41.227",
     "timeMs": 101227,
-    "groupRank": 3,
+    "groupRank": 4,
     "points": 80
   },
   {
