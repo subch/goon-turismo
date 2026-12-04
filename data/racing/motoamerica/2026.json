@@ -4,7 +4,7 @@
   "shortName": "MotoAmerica",
   "tier": "other",
   "season": 2026,
-  "syncedAt": "2026-12-04T08:33:06.674Z",
+  "syncedAt": "2026-12-04T10:32:58.466Z",
   "source": {
     "name": "results.motoamerica.com",
     "url": "https://results.motoamerica.com/"
@@ -79828,7 +79828,7 @@
     {
       "classId": "sbk",
       "type": "riders",
-      "name": "Superbike Championship",
+      "name": "Superbike Championship (summed from race results)",
       "rows": [
         {
           "pos": 1,
@@ -79836,8 +79836,8 @@
           "number": "50",
           "team": null,
           "make": null,
-          "points": 316,
-          "wins": null
+          "points": 280,
+          "wins": 6
         },
         {
           "pos": 2,
@@ -79845,8 +79845,8 @@
           "number": "40",
           "team": null,
           "make": null,
-          "points": 305,
-          "wins": null
+          "points": 260,
+          "wins": 2
         },
         {
           "pos": 3,
@@ -79854,8 +79854,8 @@
           "number": "11",
           "team": null,
           "make": null,
-          "points": 284,
-          "wins": null
+          "points": 252,
+          "wins": 4
         },
         {
           "pos": 4,
@@ -79863,224 +79863,224 @@
           "number": "95",
           "team": null,
           "make": null,
-          "points": 274,
-          "wins": null
+          "points": 250,
+          "wins": 3
         },
         {
           "pos": 5,
+          "name": "Andrew Lee",
+          "number": "14",
+          "team": null,
+          "make": null,
+          "points": 208,
+          "wins": 0
+        },
+        {
+          "pos": 6,
           "name": "Cameron Petersen",
           "number": "45",
           "team": null,
           "make": null,
-          "points": 216,
-          "wins": null
+          "points": 203,
+          "wins": 1
         },
         {
-          "pos": 6,
+          "pos": 7,
           "name": "PJ Jacobsen",
           "number": "15",
           "team": null,
           "make": null,
-          "points": 152,
-          "wins": null
+          "points": 147,
+          "wins": 0
         },
         {
-          "pos": 7,
+          "pos": 8,
           "name": "Jayson Uribe",
           "number": "36",
           "team": null,
           "make": null,
-          "points": 150,
-          "wins": null
+          "points": 133,
+          "wins": 0
         },
         {
-          "pos": 8,
+          "pos": 9,
           "name": "Brandon Paasch",
           "number": "66",
           "team": null,
           "make": null,
-          "points": 140,
-          "wins": null
-        },
-        {
-          "pos": 9,
-          "name": "Hayden Gillim",
-          "number": "69",
-          "team": null,
-          "make": null,
-          "points": 110,
-          "wins": null
+          "points": 126,
+          "wins": 0
         },
         {
           "pos": 10,
-          "name": "Richie Escalante",
-          "number": "54",
+          "name": "Carl Soltisz",
+          "number": "60",
           "team": null,
           "make": null,
-          "points": 106,
-          "wins": null
+          "points": 122,
+          "wins": 0
         },
         {
           "pos": 11,
+          "name": "Danilo Lewis",
+          "number": "94",
+          "team": null,
+          "make": null,
+          "points": 118,
+          "wins": 0
+        },
+        {
+          "pos": 12,
           "name": "Cameron Beaubier",
           "number": "1",
           "team": null,
           "make": null,
           "points": 105,
-          "wins": null
+          "wins": 1
         },
         {
-          "pos": 12,
+          "pos": 13,
+          "name": "Hayden Gillim",
+          "number": "69",
+          "team": null,
+          "make": null,
+          "points": 101,
+          "wins": 0
+        },
+        {
+          "pos": 14,
+          "name": "Richie Escalante",
+          "number": "54",
+          "team": null,
+          "make": null,
+          "points": 98,
+          "wins": 0
+        },
+        {
+          "pos": 15,
           "name": "Benjamin Smith",
           "number": "78",
           "team": null,
           "make": null,
-          "points": 97,
-          "wins": null
-        },
-        {
-          "pos": 13,
-          "name": "Andrew Lee",
-          "number": "14",
-          "team": null,
-          "make": null,
-          "points": 95,
-          "wins": null
-        },
-        {
-          "pos": 14,
-          "name": "Loris Baz",
-          "number": "76",
-          "team": null,
-          "make": null,
-          "points": 91,
-          "wins": null
-        },
-        {
-          "pos": 15,
-          "name": "Ashton Yates",
-          "number": "46",
-          "team": null,
-          "make": null,
-          "points": 64,
-          "wins": null
+          "points": 84,
+          "wins": 0
         },
         {
           "pos": 16,
-          "name": "Max Flinders",
-          "number": "88",
-          "team": null,
-          "make": null,
-          "points": 62,
-          "wins": null
-        },
-        {
-          "pos": 17,
-          "name": "Danilo Lewis",
-          "number": "94",
-          "team": null,
-          "make": null,
-          "points": 44,
-          "wins": null
-        },
-        {
-          "pos": 18,
-          "name": "Carl Soltisz",
-          "number": "60",
-          "team": null,
-          "make": null,
-          "points": 42,
-          "wins": null
-        },
-        {
-          "pos": 19,
-          "name": "Deion Campbell",
-          "number": "194",
-          "team": null,
-          "make": null,
-          "points": 41,
-          "wins": null
-        },
-        {
-          "pos": 20,
           "name": "Emanuel Nicolas Aguilar",
           "number": "919",
           "team": null,
           "make": null,
-          "points": 25,
-          "wins": null
+          "points": 78,
+          "wins": 0
+        },
+        {
+          "pos": 17,
+          "name": "Deion Campbell",
+          "number": "194",
+          "team": null,
+          "make": null,
+          "points": 71,
+          "wins": 0
+        },
+        {
+          "pos": 18,
+          "name": "Loris Baz",
+          "number": "76",
+          "team": null,
+          "make": null,
+          "points": 67,
+          "wins": 1
+        },
+        {
+          "pos": 19,
+          "name": "Max Flinders",
+          "number": "88",
+          "team": null,
+          "make": null,
+          "points": 65,
+          "wins": 0
+        },
+        {
+          "pos": 20,
+          "name": "Ashton Yates",
+          "number": "46",
+          "team": null,
+          "make": null,
+          "points": 62,
+          "wins": 0
         },
         {
           "pos": 21,
+          "name": "Christopher Durbin",
+          "number": "625",
+          "team": null,
+          "make": null,
+          "points": 50,
+          "wins": 0
+        },
+        {
+          "pos": 22,
+          "name": "Joseph Giannotto",
+          "number": "84",
+          "team": null,
+          "make": null,
+          "points": 31,
+          "wins": 0
+        },
+        {
+          "pos": 23,
           "name": "Tyler Scott",
           "number": "70",
           "team": null,
           "make": null,
-          "points": 24,
-          "wins": null
+          "points": 28,
+          "wins": 0
         },
         {
-          "pos": 22,
+          "pos": 24,
+          "name": "Zachary Schumacher",
+          "number": "90",
+          "team": null,
+          "make": null,
+          "points": 21,
+          "wins": 0
+        },
+        {
+          "pos": 25,
+          "name": "Alex Dumas",
+          "number": "16",
+          "team": null,
+          "make": null,
+          "points": 21,
+          "wins": 0
+        },
+        {
+          "pos": 26,
+          "name": "Matt Spinak",
+          "number": "627",
+          "team": null,
+          "make": null,
+          "points": 18,
+          "wins": 0
+        },
+        {
+          "pos": 27,
           "name": "Geoff May",
           "number": "199",
           "team": null,
           "make": null,
           "points": 12,
-          "wins": null
-        },
-        {
-          "pos": 23,
-          "name": "Joseph Giannotto",
-          "number": "84",
-          "team": null,
-          "make": null,
-          "points": 8,
-          "wins": null
-        },
-        {
-          "pos": 24,
-          "name": "Alex Dumas",
-          "number": "16",
-          "team": null,
-          "make": null,
-          "points": 7,
-          "wins": null
-        },
-        {
-          "pos": 25,
-          "name": "Kaleb De Keyrel",
-          "number": "51",
-          "team": null,
-          "make": null,
-          "points": 6,
-          "wins": null
-        },
-        {
-          "pos": 26,
-          "name": "Christopher Durbin",
-          "number": "625",
-          "team": null,
-          "make": null,
-          "points": 5,
-          "wins": null
-        },
-        {
-          "pos": 27,
-          "name": "Zachary Schumacher",
-          "number": "90",
-          "team": null,
-          "make": null,
-          "points": 4,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 28,
-          "name": "Larry Pegram",
-          "number": "72",
+          "name": "Patrick Ortega",
+          "number": "719",
           "team": null,
           "make": null,
-          "points": 3,
-          "wins": null
+          "points": 10,
+          "wins": 0
         },
         {
           "pos": 29,
@@ -80089,16 +80089,16 @@
           "team": null,
           "make": null,
           "points": 3,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 30,
-          "name": "Matt Spinak",
-          "number": "627",
+          "name": "Larry Pegram",
+          "number": "72",
           "team": null,
           "make": null,
-          "points": 2,
-          "wins": null
+          "points": 3,
+          "wins": 0
         },
         {
           "pos": 31,
@@ -80107,7 +80107,7 @@
           "team": null,
           "make": null,
           "points": 2,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 32,
@@ -80116,68 +80116,14 @@
           "team": null,
           "make": null,
           "points": 1,
-          "wins": null
-        },
-        {
-          "pos": 33,
-          "name": "Bryce Kornbau",
-          "number": "17",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 34,
-          "name": "Simon Reid",
-          "number": "101",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 35,
-          "name": "Patrick Ortega",
-          "number": "719",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 36,
-          "name": "Cassidy Heiser",
-          "number": "167",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 37,
-          "name": "Anthony Norton",
-          "number": "83",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 38,
-          "name": "Mark Taylor",
-          "number": "773",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
+          "wins": 0
         }
       ]
     },
     {
       "classId": "ssp",
       "type": "riders",
-      "name": "Supersport Championship",
+      "name": "Supersport Championship (summed from race results)",
       "rows": [
         {
           "pos": 1,
@@ -80185,8 +80131,8 @@
           "number": "53",
           "team": null,
           "make": null,
-          "points": 406,
-          "wins": null
+          "points": 356,
+          "wins": 9
         },
         {
           "pos": 2,
@@ -80194,8 +80140,8 @@
           "number": "2",
           "team": null,
           "make": null,
-          "points": 328,
-          "wins": null
+          "points": 288,
+          "wins": 6
         },
         {
           "pos": 3,
@@ -80203,8 +80149,8 @@
           "number": "19",
           "team": null,
           "make": null,
-          "points": 249,
-          "wins": null
+          "points": 220,
+          "wins": 0
         },
         {
           "pos": 4,
@@ -80212,8 +80158,8 @@
           "number": "4",
           "team": null,
           "make": null,
-          "points": 245,
-          "wins": null
+          "points": 216,
+          "wins": 2
         },
         {
           "pos": 5,
@@ -80221,8 +80167,8 @@
           "number": "22",
           "team": null,
           "make": null,
-          "points": 185,
-          "wins": null
+          "points": 167,
+          "wins": 0
         },
         {
           "pos": 6,
@@ -80230,8 +80176,8 @@
           "number": "70",
           "team": null,
           "make": null,
-          "points": 165,
-          "wins": null
+          "points": 161,
+          "wins": 0
         },
         {
           "pos": 7,
@@ -80239,8 +80185,8 @@
           "number": "27",
           "team": null,
           "make": null,
-          "points": 153,
-          "wins": null
+          "points": 138,
+          "wins": 0
         },
         {
           "pos": 8,
@@ -80248,8 +80194,8 @@
           "number": "144",
           "team": null,
           "make": null,
-          "points": 123,
-          "wins": null
+          "points": 104,
+          "wins": 0
         },
         {
           "pos": 9,
@@ -80257,8 +80203,8 @@
           "number": "98",
           "team": null,
           "make": null,
-          "points": 118,
-          "wins": null
+          "points": 99,
+          "wins": 0
         },
         {
           "pos": 10,
@@ -80266,26 +80212,26 @@
           "number": "26",
           "team": null,
           "make": null,
-          "points": 78,
-          "wins": null
+          "points": 70,
+          "wins": 0
         },
         {
           "pos": 11,
-          "name": "Joseph LiMandri Jr",
-          "number": "641",
-          "team": null,
-          "make": null,
-          "points": 72,
-          "wins": null
-        },
-        {
-          "pos": 12,
           "name": "Alexander Enriquez",
           "number": "12",
           "team": null,
           "make": null,
-          "points": 70,
-          "wins": null
+          "points": 68,
+          "wins": 0
+        },
+        {
+          "pos": 12,
+          "name": "Joseph LiMandri Jr",
+          "number": "641",
+          "team": null,
+          "make": null,
+          "points": 60,
+          "wins": 0
         },
         {
           "pos": 13,
@@ -80294,7 +80240,7 @@
           "team": null,
           "make": null,
           "points": 42,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 14,
@@ -80303,34 +80249,34 @@
           "team": null,
           "make": null,
           "points": 41,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 15,
-          "name": "Wristin Grigg",
-          "number": "272",
-          "team": null,
-          "make": null,
-          "points": 35,
-          "wins": null
-        },
-        {
-          "pos": 16,
           "name": "Jaret Nassaney",
           "number": "59",
           "team": null,
           "make": null,
-          "points": 35,
-          "wins": null
+          "points": 34,
+          "wins": 0
+        },
+        {
+          "pos": 16,
+          "name": "Wristin Grigg",
+          "number": "272",
+          "team": null,
+          "make": null,
+          "points": 32,
+          "wins": 0
         },
         {
           "pos": 17,
-          "name": "Ryder Davis",
-          "number": "555",
+          "name": "Jason Waters",
+          "number": "92",
           "team": null,
           "make": null,
-          "points": 27,
-          "wins": null
+          "points": 26,
+          "wins": 0
         },
         {
           "pos": 18,
@@ -80339,88 +80285,88 @@
           "team": null,
           "make": null,
           "points": 26,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 19,
-          "name": "Jason Waters",
-          "number": "92",
-          "team": null,
-          "make": null,
-          "points": 26,
-          "wins": null
-        },
-        {
-          "pos": 20,
-          "name": "Cameron Dunker",
-          "number": "33",
-          "team": null,
-          "make": null,
-          "points": 25,
-          "wins": null
-        },
-        {
-          "pos": 21,
           "name": "Gus Rodio",
           "number": "96",
           "team": null,
           "make": null,
           "points": 22,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 22,
-          "name": "Stefano Mesa",
-          "number": "37",
-          "team": null,
-          "make": null,
-          "points": 21,
-          "wins": null
-        },
-        {
-          "pos": 23,
+          "pos": 20,
           "name": "Mikey Lou Sanchez",
           "number": "551",
           "team": null,
           "make": null,
           "points": 20,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 24,
+          "pos": 21,
           "name": "Harrison Voight",
           "number": "129",
           "team": null,
           "make": null,
           "points": 20,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 25,
+          "pos": 22,
+          "name": "Ryder Davis",
+          "number": "555",
+          "team": null,
+          "make": null,
+          "points": 18,
+          "wins": 0
+        },
+        {
+          "pos": 23,
           "name": "Avery Dreher",
           "number": "47",
           "team": null,
           "make": null,
           "points": 18,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 26,
+          "pos": 24,
           "name": "Logan Cunnison",
           "number": "58",
           "team": null,
           "make": null,
           "points": 18,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 27,
+          "pos": 25,
+          "name": "Cameron  Dunker",
+          "number": "33",
+          "team": null,
+          "make": null,
+          "points": 17,
+          "wins": 0
+        },
+        {
+          "pos": 26,
           "name": "Shane Maggs",
           "number": "29",
           "team": null,
           "make": null,
-          "points": 15,
-          "wins": null
+          "points": 14,
+          "wins": 0
+        },
+        {
+          "pos": 27,
+          "name": "Stefano Mesa",
+          "number": "37",
+          "team": null,
+          "make": null,
+          "points": 14,
+          "wins": 0
         },
         {
           "pos": 28,
@@ -80428,8 +80374,8 @@
           "number": "35",
           "team": null,
           "make": null,
-          "points": 14,
-          "wins": null
+          "points": 8,
+          "wins": 0
         },
         {
           "pos": 29,
@@ -80438,7 +80384,7 @@
           "team": null,
           "make": null,
           "points": 7,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 30,
@@ -80447,7 +80393,7 @@
           "team": null,
           "make": null,
           "points": 7,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 31,
@@ -80456,25 +80402,25 @@
           "team": null,
           "make": null,
           "points": 7,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 32,
-          "name": "Victor Perez de Leon",
-          "number": "161",
-          "team": null,
-          "make": null,
-          "points": 6,
-          "wins": null
-        },
-        {
-          "pos": 33,
           "name": "Max VanDenBrouck",
           "number": "48",
           "team": null,
           "make": null,
           "points": 6,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 33,
+          "name": "Victor Perez de Leon",
+          "number": "161",
+          "team": null,
+          "make": null,
+          "points": 6,
+          "wins": 0
         },
         {
           "pos": 34,
@@ -80483,329 +80429,77 @@
           "team": null,
           "make": null,
           "points": 5,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 35,
-          "name": "Jayden Fernandez",
-          "number": "113",
-          "team": null,
-          "make": null,
-          "points": 4,
-          "wins": null
-        },
-        {
-          "pos": 36,
-          "name": "Rossi Moor",
-          "number": "36",
-          "team": null,
-          "make": null,
-          "points": 4,
-          "wins": null
-        },
-        {
-          "pos": 37,
           "name": "Logan Oster",
           "number": "137",
           "team": null,
           "make": null,
           "points": 4,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 36,
+          "name": "Jayden Fernandez",
+          "number": "113",
+          "team": null,
+          "make": null,
+          "points": 4,
+          "wins": 0
+        },
+        {
+          "pos": 37,
+          "name": "Rossi Moor",
+          "number": "36",
+          "team": null,
+          "make": null,
+          "points": 4,
+          "wins": 0
         },
         {
           "pos": 38,
-          "name": "Ella Dreher",
-          "number": "10",
-          "team": null,
-          "make": null,
-          "points": 3,
-          "wins": null
-        },
-        {
-          "pos": 39,
           "name": "Edgar Zaragoza",
           "number": "127",
           "team": null,
           "make": null,
           "points": 3,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 39,
+          "name": "Ella Dreher",
+          "number": "10",
+          "team": null,
+          "make": null,
+          "points": 3,
+          "wins": 0
         },
         {
           "pos": 40,
-          "name": "Kevin Horney",
-          "number": "440",
-          "team": null,
-          "make": null,
-          "points": 2,
-          "wins": null
-        },
-        {
-          "pos": 41,
           "name": "Alex Arango",
           "number": "89",
           "team": null,
           "make": null,
           "points": 2,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 42,
-          "name": "Logan Monk",
-          "number": "111",
+          "pos": 41,
+          "name": "Kevin Horney",
+          "number": "440",
           "team": null,
           "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 43,
-          "name": "Ivan Arturo Muñoz Márquez",
-          "number": "190",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 44,
-          "name": "Adam Brown",
-          "number": "303",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 45,
-          "name": "Melissa Paris",
-          "number": "413",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 46,
-          "name": "Jake Vandal",
-          "number": "18",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 47,
-          "name": "Jeff Bean",
-          "number": "311",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 48,
-          "name": "Hayden Diedrich",
-          "number": "151",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 49,
-          "name": "Danny Webb",
-          "number": "199",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 50,
-          "name": "PJ Jacobsen",
-          "number": "15",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 51,
-          "name": "Gary Yancoskie",
-          "number": "521",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 52,
-          "name": "Bryce Kornbau",
-          "number": "17",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 53,
-          "name": "Richie Escalante",
-          "number": "54",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 54,
-          "name": "Austin Martinez",
-          "number": "999",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 55,
-          "name": "Dylan Bauer",
-          "number": "401",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 56,
-          "name": "Alex Ricci",
-          "number": "120",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 57,
-          "name": "Ivan Rivera",
-          "number": "483",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 58,
-          "name": "Chuck Ivey",
-          "number": "131",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 59,
-          "name": "Chase Black",
-          "number": "41",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 60,
-          "name": "Gary Johnson",
-          "number": "711",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 61,
-          "name": "Carl Soltisz",
-          "number": "60",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 62,
-          "name": "Sean Hopkins",
-          "number": "901",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 63,
-          "name": "Ross Irwin",
-          "number": "101",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 64,
-          "name": "Anthony Fania Jr",
-          "number": "841",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 65,
-          "name": "Gabriel Da Silva",
-          "number": "74",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 66,
-          "name": "Peter Hickman",
-          "number": "765",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 67,
-          "name": "Bear Stevenson",
-          "number": "508",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 68,
-          "name": "Leandro Mello",
-          "number": "909",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 69,
-          "name": "Kyle Kearcher",
-          "number": "126",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
+          "points": 2,
+          "wins": 0
         }
       ]
     },
     {
       "classId": "twn",
       "type": "riders",
-      "name": "Twins Cup Championship",
+      "name": "Twins Cup Championship (summed from race results)",
       "rows": [
         {
           "pos": 1,
@@ -80813,44 +80507,44 @@
           "number": "31",
           "team": null,
           "make": null,
-          "points": 274,
-          "wins": null
+          "points": 233,
+          "wins": 7
         },
         {
           "pos": 2,
-          "name": "Bodie Paige",
-          "number": "65",
-          "team": null,
-          "make": null,
-          "points": 184,
-          "wins": null
-        },
-        {
-          "pos": 3,
           "name": "Sam Drane",
           "number": "59",
           "team": null,
           "make": null,
-          "points": 170,
-          "wins": null
+          "points": 148,
+          "wins": 1
+        },
+        {
+          "pos": 3,
+          "name": "Bodie Paige",
+          "number": "65",
+          "team": null,
+          "make": null,
+          "points": 143,
+          "wins": 1
         },
         {
           "pos": 4,
-          "name": "Matthew Chapin",
-          "number": "95",
-          "team": null,
-          "make": null,
-          "points": 168,
-          "wins": null
-        },
-        {
-          "pos": 5,
           "name": "Isaac Woodworth",
           "number": "27",
           "team": null,
           "make": null,
-          "points": 159,
-          "wins": null
+          "points": 133,
+          "wins": 1
+        },
+        {
+          "pos": 5,
+          "name": "Matthew Chapin",
+          "number": "95",
+          "team": null,
+          "make": null,
+          "points": 128,
+          "wins": 1
         },
         {
           "pos": 6,
@@ -80858,35 +80552,35 @@
           "number": "116",
           "team": null,
           "make": null,
-          "points": 113,
-          "wins": null
+          "points": 101,
+          "wins": 0
         },
         {
           "pos": 7,
-          "name": "Andrew Weyh",
-          "number": "62",
-          "team": null,
-          "make": null,
-          "points": 80,
-          "wins": null
-        },
-        {
-          "pos": 8,
           "name": "Seth Dahmer",
           "number": "34",
           "team": null,
           "make": null,
-          "points": 73,
-          "wins": null
+          "points": 63,
+          "wins": 0
+        },
+        {
+          "pos": 8,
+          "name": "Andrew Weyh",
+          "number": "62",
+          "team": null,
+          "make": null,
+          "points": 61,
+          "wins": 0
         },
         {
           "pos": 9,
-          "name": "Logan Cunnison",
-          "number": "58",
+          "name": "Solly Mervis",
+          "number": "25",
           "team": null,
           "make": null,
-          "points": 62,
-          "wins": null
+          "points": 52,
+          "wins": 0
         },
         {
           "pos": 10,
@@ -80894,8 +80588,8 @@
           "number": "128",
           "team": null,
           "make": null,
-          "points": 62,
-          "wins": null
+          "points": 50,
+          "wins": 0
         },
         {
           "pos": 11,
@@ -80903,53 +80597,53 @@
           "number": "781",
           "team": null,
           "make": null,
-          "points": 56,
-          "wins": null
+          "points": 50,
+          "wins": 0
         },
         {
           "pos": 12,
-          "name": "Solly Mervis",
-          "number": "25",
+          "name": "Logan Cunnison",
+          "number": "58",
           "team": null,
           "make": null,
-          "points": 52,
-          "wins": null
+          "points": 47,
+          "wins": 0
         },
         {
           "pos": 13,
-          "name": "Eli Block",
-          "number": "292",
-          "team": null,
-          "make": null,
-          "points": 50,
-          "wins": null
-        },
-        {
-          "pos": 14,
           "name": "Chase Brown",
           "number": "11",
           "team": null,
           "make": null,
-          "points": 42,
-          "wins": null
+          "points": 39,
+          "wins": 0
+        },
+        {
+          "pos": 14,
+          "name": "Eli Block",
+          "number": "292",
+          "team": null,
+          "make": null,
+          "points": 35,
+          "wins": 0
         },
         {
           "pos": 15,
-          "name": "Zachary Foster",
-          "number": "254",
-          "team": null,
-          "make": null,
-          "points": 34,
-          "wins": null
-        },
-        {
-          "pos": 16,
           "name": "Jody Barry",
           "number": "716",
           "team": null,
           "make": null,
           "points": 33,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 16,
+          "name": "Zachary Foster",
+          "number": "254",
+          "team": null,
+          "make": null,
+          "points": 28,
+          "wins": 0
         },
         {
           "pos": 17,
@@ -80957,8 +80651,8 @@
           "number": "28",
           "team": null,
           "make": null,
-          "points": 28,
-          "wins": null
+          "points": 25,
+          "wins": 0
         },
         {
           "pos": 18,
@@ -80967,7 +80661,7 @@
           "team": null,
           "make": null,
           "points": 20,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 19,
@@ -80976,7 +80670,7 @@
           "team": null,
           "make": null,
           "points": 20,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 20,
@@ -80985,34 +80679,34 @@
           "team": null,
           "make": null,
           "points": 18,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 21,
-          "name": "Nathan Gouker",
-          "number": "19",
-          "team": null,
-          "make": null,
-          "points": 16,
-          "wins": null
-        },
-        {
-          "pos": 22,
           "name": "Tate Black",
           "number": "201",
           "team": null,
           "make": null,
           "points": 16,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 22,
+          "name": "Nathan Gouker",
+          "number": "19",
+          "team": null,
+          "make": null,
+          "points": 16,
+          "wins": 0
         },
         {
           "pos": 23,
-          "name": "Juliana Fernandez",
-          "number": "119",
+          "name": "Keith Buras",
+          "number": "141",
           "team": null,
           "make": null,
-          "points": 11,
-          "wins": null
+          "points": 9,
+          "wins": 0
         },
         {
           "pos": 24,
@@ -81020,35 +80714,35 @@
           "number": "36",
           "team": null,
           "make": null,
-          "points": 10,
-          "wins": null
+          "points": 9,
+          "wins": 0
         },
         {
           "pos": 25,
-          "name": "Keith Buras",
-          "number": "141",
-          "team": null,
-          "make": null,
-          "points": 9,
-          "wins": null
-        },
-        {
-          "pos": 26,
           "name": "Cole Varnes",
           "number": "241",
           "team": null,
           "make": null,
           "points": 8,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 27,
+          "pos": 26,
           "name": "Joshua Raymond",
           "number": "991",
           "team": null,
           "make": null,
           "points": 8,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 27,
+          "name": "John McDonald",
+          "number": "144",
+          "team": null,
+          "make": null,
+          "points": 6,
+          "wins": 0
         },
         {
           "pos": 28,
@@ -81057,43 +80751,43 @@
           "team": null,
           "make": null,
           "points": 6,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 29,
-          "name": "John McDonald",
-          "number": "144",
-          "team": null,
-          "make": null,
-          "points": 6,
-          "wins": null
-        },
-        {
-          "pos": 30,
           "name": "Oren Bilik",
           "number": "805",
           "team": null,
           "make": null,
           "points": 6,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 31,
+          "pos": 30,
           "name": "Gio Alvarez",
           "number": "822",
           "team": null,
           "make": null,
           "points": 5,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 32,
+          "pos": 31,
           "name": "Jacob Crossman",
           "number": "221",
           "team": null,
           "make": null,
           "points": 4,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 32,
+          "name": "Juliana Fernandez",
+          "number": "119",
+          "team": null,
+          "make": null,
+          "points": 4,
+          "wins": 0
         },
         {
           "pos": 33,
@@ -81102,7 +80796,7 @@
           "team": null,
           "make": null,
           "points": 3,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 34,
@@ -81111,43 +80805,43 @@
           "team": null,
           "make": null,
           "points": 3,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 35,
-          "name": "Adam Guyer",
-          "number": "240",
-          "team": null,
-          "make": null,
-          "points": 2,
-          "wins": null
-        },
-        {
-          "pos": 36,
           "name": "Gabrielly Lewis",
           "number": "117",
           "team": null,
           "make": null,
           "points": 2,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 37,
+          "pos": 36,
           "name": "Maxon McLaughlin",
           "number": "713",
           "team": null,
           "make": null,
           "points": 2,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 37,
+          "name": "Adam Guyer",
+          "number": "240",
+          "team": null,
+          "make": null,
+          "points": 2,
+          "wins": 0
         },
         {
           "pos": 38,
-          "name": "Marques Williams II",
-          "number": "186",
+          "name": "Drew Vandal",
+          "number": "198",
           "team": null,
           "make": null,
           "points": 1,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 39,
@@ -81156,356 +80850,32 @@
           "team": null,
           "make": null,
           "points": 1,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 40,
-          "name": "Drew Vandal",
-          "number": "198",
-          "team": null,
-          "make": null,
-          "points": 1,
-          "wins": null
-        },
-        {
-          "pos": 41,
-          "name": "Brian Conrad",
-          "number": "142",
-          "team": null,
-          "make": null,
-          "points": 1,
-          "wins": null
-        },
-        {
-          "pos": 42,
           "name": "Bear Stevenson",
           "number": "508",
           "team": null,
           "make": null,
           "points": 1,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 43,
-          "name": "Ned Brown",
-          "number": "298",
+          "pos": 41,
+          "name": "Marques Williams II",
+          "number": "186",
           "team": null,
           "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 44,
-          "name": "Jacob Werner",
-          "number": "113",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 45,
-          "name": "Levi Badie",
-          "number": "71",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 46,
-          "name": "Melvin McKellar Jr",
-          "number": "115",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 47,
-          "name": "Tommy Hynes",
-          "number": "357",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 48,
-          "name": "Kensei Matsudaira",
-          "number": "74",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 49,
-          "name": "Dan Hawkins",
-          "number": "164",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 50,
-          "name": "James Monson",
-          "number": "708",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 51,
-          "name": "Graham Williams",
-          "number": "247",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 52,
-          "name": "Daniel Caron",
-          "number": "255",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 53,
-          "name": "Sergio Molfetta",
-          "number": "829",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 54,
-          "name": "Rich Foster",
-          "number": "757",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 55,
-          "name": "Brett Donahue",
-          "number": "110",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 56,
-          "name": "William Schneider",
-          "number": "927",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 57,
-          "name": "Rafa Amorim",
-          "number": "135",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 58,
-          "name": "Ryan Carson",
-          "number": "754",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 59,
-          "name": "Chris Haesemeyer",
-          "number": "180",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 60,
-          "name": "Sean Ungvarsky",
-          "number": "48",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 61,
-          "name": "Max Pagliaroli",
-          "number": "610",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 62,
-          "name": "Ethan Song",
-          "number": "871",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 63,
-          "name": "Emma Betters",
-          "number": "421",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 64,
-          "name": "Randall Workman",
-          "number": "905",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 65,
-          "name": "Trase Boudreau",
-          "number": "16",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 66,
-          "name": "Mark Biletnikoff",
-          "number": "225",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 67,
-          "name": "Charles Burton IV",
-          "number": "444",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 68,
-          "name": "Alex Spanos",
-          "number": "766",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 69,
-          "name": "Rodney Vest",
-          "number": "310",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 70,
-          "name": "Greg Reisinger",
-          "number": "996",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 71,
-          "name": "Maxim Gulinsky",
-          "number": "888",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 72,
-          "name": "Jerry Reeves Jr",
-          "number": "728",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 73,
-          "name": "Elisa Gendron-Belen",
-          "number": "78",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 74,
-          "name": "Valen Gomez",
-          "number": "146",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 75,
-          "name": "Josef Bittner",
-          "number": "918",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 76,
-          "name": "Charles Ceparano",
-          "number": "850",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 77,
-          "name": "Ryan Shoenfelt",
-          "number": "384",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
+          "points": 1,
+          "wins": 0
         }
       ]
     },
     {
       "classId": "ktb",
       "type": "riders",
-      "name": "King of the Baggers Championship",
+      "name": "King of the Baggers Championship (summed from race results)",
       "rows": [
         {
           "pos": 1,
@@ -81513,8 +80883,8 @@
           "number": "69",
           "team": null,
           "make": null,
-          "points": 287,
-          "wins": null
+          "points": 294,
+          "wins": 7
         },
         {
           "pos": 2,
@@ -81522,53 +80892,53 @@
           "number": "38",
           "team": null,
           "make": null,
-          "points": 230,
-          "wins": null
+          "points": 292,
+          "wins": 3
         },
         {
           "pos": 3,
-          "name": "Troy Herfoss",
-          "number": "17",
-          "team": null,
-          "make": null,
-          "points": 228,
-          "wins": null
-        },
-        {
-          "pos": 4,
           "name": "Kyle Wyman",
           "number": "1",
           "team": null,
           "make": null,
-          "points": 169,
-          "wins": null
+          "points": 239,
+          "wins": 4
+        },
+        {
+          "pos": 4,
+          "name": "Troy Herfoss",
+          "number": "17",
+          "team": null,
+          "make": null,
+          "points": 221,
+          "wins": 2
         },
         {
           "pos": 5,
-          "name": "Tyler O'Hara",
-          "number": "29",
-          "team": null,
-          "make": null,
-          "points": 157,
-          "wins": null
-        },
-        {
-          "pos": 6,
           "name": "James Rispoli",
           "number": "43",
           "team": null,
           "make": null,
-          "points": 145,
-          "wins": null
+          "points": 151,
+          "wins": 0
         },
         {
-          "pos": 7,
+          "pos": 6,
           "name": "Rocco Landers",
           "number": "97",
           "team": null,
           "make": null,
-          "points": 137,
-          "wins": null
+          "points": 142,
+          "wins": 0
+        },
+        {
+          "pos": 7,
+          "name": "Tyler O'Hara",
+          "number": "29",
+          "team": null,
+          "make": null,
+          "points": 135,
+          "wins": 0
         },
         {
           "pos": 8,
@@ -81576,8 +80946,8 @@
           "number": "88",
           "team": null,
           "make": null,
-          "points": 89,
-          "wins": null
+          "points": 72,
+          "wins": 0
         },
         {
           "pos": 9,
@@ -81585,8 +80955,8 @@
           "number": "85",
           "team": null,
           "make": null,
-          "points": 83,
-          "wins": null
+          "points": 66,
+          "wins": 0
         },
         {
           "pos": 10,
@@ -81594,8 +80964,8 @@
           "number": "78",
           "team": null,
           "make": null,
-          "points": 67,
-          "wins": null
+          "points": 59,
+          "wins": 0
         },
         {
           "pos": 11,
@@ -81604,7 +80974,7 @@
           "team": null,
           "make": null,
           "points": 50,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 12,
@@ -81613,7 +80983,7 @@
           "team": null,
           "make": null,
           "points": 15,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 13,
@@ -81622,14 +80992,14 @@
           "team": null,
           "make": null,
           "points": 9,
-          "wins": null
+          "wins": 0
         }
       ]
     },
     {
       "classId": "msh",
       "type": "riders",
-      "name": "Super Hooligan Championship",
+      "name": "Super Hooligan Championship (summed from race results)",
       "rows": [
         {
           "pos": 1,
@@ -81637,8 +81007,8 @@
           "number": "74",
           "team": null,
           "make": null,
-          "points": 213,
-          "wins": null
+          "points": 168,
+          "wins": 3
         },
         {
           "pos": 2,
@@ -81646,8 +81016,8 @@
           "number": "62",
           "team": null,
           "make": null,
-          "points": 208,
-          "wins": null
+          "points": 163,
+          "wins": 2
         },
         {
           "pos": 3,
@@ -81655,8 +81025,8 @@
           "number": "95",
           "team": null,
           "make": null,
-          "points": 167,
-          "wins": null
+          "points": 135,
+          "wins": 2
         },
         {
           "pos": 4,
@@ -81664,8 +81034,8 @@
           "number": "1",
           "team": null,
           "make": null,
-          "points": 131,
-          "wins": null
+          "points": 120,
+          "wins": 1
         },
         {
           "pos": 5,
@@ -81673,8 +81043,8 @@
           "number": "85",
           "team": null,
           "make": null,
-          "points": 122,
-          "wins": null
+          "points": 102,
+          "wins": 1
         },
         {
           "pos": 6,
@@ -81682,8 +81052,8 @@
           "number": "23",
           "team": null,
           "make": null,
-          "points": 112,
-          "wins": null
+          "points": 86,
+          "wins": 1
         },
         {
           "pos": 7,
@@ -81691,35 +81061,35 @@
           "number": "311",
           "team": null,
           "make": null,
-          "points": 104,
-          "wins": null
+          "points": 84,
+          "wins": 0
         },
         {
           "pos": 8,
-          "name": "Ben Gloddy",
-          "number": "44",
-          "team": null,
-          "make": null,
-          "points": 81,
-          "wins": null
-        },
-        {
-          "pos": 9,
-          "name": "Hawk Mazzotta",
-          "number": "21",
-          "team": null,
-          "make": null,
-          "points": 72,
-          "wins": null
-        },
-        {
-          "pos": 10,
           "name": "Cory West",
           "number": "13",
           "team": null,
           "make": null,
           "points": 68,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 9,
+          "name": "Ben Gloddy",
+          "number": "44",
+          "team": null,
+          "make": null,
+          "points": 66,
+          "wins": 0
+        },
+        {
+          "pos": 10,
+          "name": "Hawk Mazzotta",
+          "number": "21",
+          "team": null,
+          "make": null,
+          "points": 61,
+          "wins": 0
         },
         {
           "pos": 11,
@@ -81728,7 +81098,7 @@
           "team": null,
           "make": null,
           "points": 57,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 12,
@@ -81737,88 +81107,88 @@
           "team": null,
           "make": null,
           "points": 56,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 13,
-          "name": "Jeremy McWilliams",
-          "number": "99",
-          "team": null,
-          "make": null,
-          "points": 43,
-          "wins": null
-        },
-        {
-          "pos": 14,
           "name": "Michael Gilbert",
           "number": "55",
           "team": null,
           "make": null,
           "points": 29,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 15,
-          "name": "Joel Ohman",
-          "number": "192",
-          "team": null,
-          "make": null,
-          "points": 28,
-          "wins": null
-        },
-        {
-          "pos": 16,
-          "name": "Seth Dahmer",
-          "number": "134",
+          "pos": 14,
+          "name": "Jeremy McWilliams",
+          "number": "99",
           "team": null,
           "make": null,
           "points": 26,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 17,
-          "name": "Jeremy Taubman",
-          "number": "417",
-          "team": null,
-          "make": null,
-          "points": 24,
-          "wins": null
-        },
-        {
-          "pos": 18,
+          "pos": 15,
           "name": "Travis Wyman",
           "number": "10",
           "team": null,
           "make": null,
           "points": 23,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 19,
+          "pos": 16,
           "name": "Michael Henao",
           "number": "787",
           "team": null,
           "make": null,
           "points": 22,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 20,
+          "pos": 17,
+          "name": "Joel Ohman",
+          "number": "192",
+          "team": null,
+          "make": null,
+          "points": 19,
+          "wins": 0
+        },
+        {
+          "pos": 18,
+          "name": "Jeremy Taubman",
+          "number": "417",
+          "team": null,
+          "make": null,
+          "points": 19,
+          "wins": 0
+        },
+        {
+          "pos": 19,
           "name": "Hunter Dunham",
           "number": "17",
           "team": null,
           "make": null,
           "points": 16,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 21,
+          "pos": 20,
           "name": "Kaleb De Keyrel",
           "number": "51",
           "team": null,
           "make": null,
           "points": 13,
-          "wins": null
+          "wins": 0
+        },
+        {
+          "pos": 21,
+          "name": "Seth Dahmer",
+          "number": "134",
+          "team": null,
+          "make": null,
+          "points": 13,
+          "wins": 0
         },
         {
           "pos": 22,
@@ -81827,7 +81197,7 @@
           "team": null,
           "make": null,
           "points": 12,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 23,
@@ -81836,7 +81206,7 @@
           "team": null,
           "make": null,
           "points": 10,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 24,
@@ -81845,304 +81215,70 @@
           "team": null,
           "make": null,
           "points": 10,
-          "wins": null
+          "wins": 0
         },
         {
           "pos": 25,
-          "name": "Kyle Kearcher",
-          "number": "126",
-          "team": null,
-          "make": null,
-          "points": 7,
-          "wins": null
-        },
-        {
-          "pos": 26,
-          "name": "Trevis Carr",
-          "number": "814",
-          "team": null,
-          "make": null,
-          "points": 7,
-          "wins": null
-        },
-        {
-          "pos": 27,
           "name": "Rusty Gill",
           "number": "45",
           "team": null,
           "make": null,
           "points": 7,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 28,
+          "pos": 26,
+          "name": "Kyle Kearcher",
+          "number": "126",
+          "team": null,
+          "make": null,
+          "points": 5,
+          "wins": 0
+        },
+        {
+          "pos": 27,
           "name": "Rich Foster",
           "number": "101",
           "team": null,
           "make": null,
           "points": 3,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 29,
+          "pos": 28,
           "name": "Beau Ashley Beaton",
           "number": "86",
           "team": null,
           "make": null,
           "points": 2,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 30,
+          "pos": 29,
           "name": "Austin Pully",
           "number": "218",
           "team": null,
           "make": null,
           "points": 2,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 31,
+          "pos": 30,
           "name": "Steven Shakespeare",
           "number": "172",
           "team": null,
           "make": null,
           "points": 2,
-          "wins": null
+          "wins": 0
         },
         {
-          "pos": 32,
-          "name": "William Cornelius",
-          "number": "460",
-          "team": null,
-          "make": null,
-          "points": 2,
-          "wins": null
-        },
-        {
-          "pos": 33,
+          "pos": 31,
           "name": "Leroy Eshelman",
           "number": "381",
           "team": null,
           "make": null,
           "points": 1,
-          "wins": null
-        },
-        {
-          "pos": 34,
-          "name": "Andres Jaramillo",
-          "number": "998",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 35,
-          "name": "John Shield",
-          "number": "458",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 36,
-          "name": "Sean Morris",
-          "number": "61",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 37,
-          "name": "Danny Dominguez",
-          "number": "268",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 38,
-          "name": "Nathan Aldrich",
-          "number": "527",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 39,
-          "name": "Rance Taylor",
-          "number": "198",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 40,
-          "name": "John Paul Green",
-          "number": "210",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 41,
-          "name": "AJ Peaslee",
-          "number": "16",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 42,
-          "name": "Rodney Vest",
-          "number": "310",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 43,
-          "name": "Joel Powell",
-          "number": "703",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 44,
-          "name": "Lorenzo Ruiz",
-          "number": "550",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 45,
-          "name": "Aaron Galloway",
-          "number": "985",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 46,
-          "name": "Brian Mullins",
-          "number": "626",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 47,
-          "name": "Paul Mitchell",
-          "number": "479",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 48,
-          "name": "Casey Clark",
-          "number": "151",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 49,
-          "name": "Joseph Katzberg",
-          "number": "114",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 50,
-          "name": "Donnie Vines",
-          "number": "89",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 51,
-          "name": "Craig Frantz",
-          "number": "925",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 52,
-          "name": "Mark Holden",
-          "number": "11",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 53,
-          "name": "Derek dela Noche",
-          "number": "223",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 54,
-          "name": "Joshua Everitt",
-          "number": "440",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 55,
-          "name": "Carbon Merrill",
-          "number": "157",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 56,
-          "name": "Andrew Graham",
-          "number": "142",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
-        },
-        {
-          "pos": 57,
-          "name": "Rene Werner",
-          "number": "105",
-          "team": null,
-          "make": null,
-          "points": 0,
-          "wins": null
+          "wins": 0
         }
       ]
     }
