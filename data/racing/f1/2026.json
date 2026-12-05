@@ -4,7 +4,7 @@
   "shortName": "F1",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-12-05T16:32:31.197Z",
+  "syncedAt": "2026-12-05T18:32:33.674Z",
   "source": {
     "name": "Jolpica F1 API (Ergast successor)",
     "url": "https://api.jolpi.ca/"
@@ -17994,7 +17994,7 @@
           "name": "Qualifying",
           "startUtc": "2026-12-05T14:00:00Z",
           "endUtc": null,
-          "status": "live",
+          "status": "finished",
           "results": null
         },
         {
