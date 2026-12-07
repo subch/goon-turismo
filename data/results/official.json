@@ -8377,10 +8377,18 @@
   },
   {
     "eventId": "tt-2026-12-03-tsukuba-circuit",
+    "psn": "devmotron",
+    "timeRaw": "1:06.169",
+    "timeMs": 66169,
+    "groupRank": 2,
+    "points": 65
+  },
+  {
+    "eventId": "tt-2026-12-03-tsukuba-circuit",
     "psn": "rickiep00h",
     "timeRaw": "1:06.713",
     "timeMs": 66713,
-    "groupRank": 2,
+    "groupRank": 3,
     "points": 57
   },
   {
