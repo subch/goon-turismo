@@ -4,7 +4,7 @@
   "shortName": "F1",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-12-05T22:32:33.710Z",
+  "syncedAt": "2026-12-10T00:32:39.080Z",
   "source": {
     "name": "Jolpica F1 API (Ergast successor)",
     "url": "https://api.jolpi.ca/"
@@ -17953,9 +17953,9 @@
       "country": "UAE",
       "dateStart": "2026-12-04",
       "dateEnd": "2026-12-06",
-      "status": "live",
+      "status": "finished",
       "officialUrl": "https://www.formula1.com/en/results/2026/races",
-      "complete": false,
+      "complete": true,
       "sessions": [
         {
           "id": "23-firstpractice",
@@ -18335,8 +18335,339 @@
           "name": "Grand Prix",
           "startUtc": "2026-12-06T13:00:00Z",
           "endUtc": null,
-          "status": "upcoming",
-          "results": null
+          "status": "finished",
+          "results": [
+            {
+              "pos": 1,
+              "number": "3",
+              "name": "Max Verstappen",
+              "team": "Red Bull",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": "1:27:36.635",
+              "gap": null,
+              "interval": null,
+              "bestLap": "1:27.335",
+              "points": 25,
+              "status": "Finished"
+            },
+            {
+              "pos": 2,
+              "number": "81",
+              "name": "Oscar Piastri",
+              "team": "McLaren",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+1.672",
+              "interval": null,
+              "bestLap": "1:28.070",
+              "points": 18,
+              "status": "Finished"
+            },
+            {
+              "pos": 3,
+              "number": "12",
+              "name": "Andrea Kimi Antonelli",
+              "team": "Mercedes",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+2.315",
+              "interval": null,
+              "bestLap": "1:28.226",
+              "points": 15,
+              "status": "Finished"
+            },
+            {
+              "pos": 4,
+              "number": "63",
+              "name": "George Russell",
+              "team": "Mercedes",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+9.533",
+              "interval": null,
+              "bestLap": "1:27.850",
+              "points": 12,
+              "status": "Finished"
+            },
+            {
+              "pos": 5,
+              "number": "1",
+              "name": "Lando Norris",
+              "team": "McLaren",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+13.790",
+              "interval": null,
+              "bestLap": "1:27.949",
+              "points": 10,
+              "status": "Finished"
+            },
+            {
+              "pos": 6,
+              "number": "44",
+              "name": "Lewis Hamilton",
+              "team": "Ferrari",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+15.802",
+              "interval": null,
+              "bestLap": "1:27.508",
+              "points": 8,
+              "status": "Finished"
+            },
+            {
+              "pos": 7,
+              "number": "16",
+              "name": "Charles Leclerc",
+              "team": "Ferrari",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+17.050",
+              "interval": null,
+              "bestLap": "1:27.970",
+              "points": 6,
+              "status": "Finished"
+            },
+            {
+              "pos": 8,
+              "number": "6",
+              "name": "Isack Hadjar",
+              "team": "Red Bull",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+23.772",
+              "interval": null,
+              "bestLap": "1:28.109",
+              "points": 4,
+              "status": "Finished"
+            },
+            {
+              "pos": 9,
+              "number": "10",
+              "name": "Pierre Gasly",
+              "team": "Alpine F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+1:14.443",
+              "interval": null,
+              "bestLap": "1:30.027",
+              "points": 2,
+              "status": "Finished"
+            },
+            {
+              "pos": 10,
+              "number": "87",
+              "name": "Oliver Bearman",
+              "team": "Haas F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+1:23.174",
+              "interval": null,
+              "bestLap": "1:28.953",
+              "points": 1,
+              "status": "Finished"
+            },
+            {
+              "pos": 11,
+              "number": "43",
+              "name": "Franco Colapinto",
+              "team": "Alpine F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+1:25.366",
+              "interval": null,
+              "bestLap": "1:28.587",
+              "points": 0,
+              "status": "Finished"
+            },
+            {
+              "pos": 12,
+              "number": "27",
+              "name": "Nico Hülkenberg",
+              "team": "Audi",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+1:26.310",
+              "interval": null,
+              "bestLap": "1:28.816",
+              "points": 0,
+              "status": "Finished"
+            },
+            {
+              "pos": 13,
+              "number": "30",
+              "name": "Liam Lawson",
+              "team": "RB F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "58",
+              "time": null,
+              "gap": "+1:26.852",
+              "interval": null,
+              "bestLap": "1:29.659",
+              "points": 0,
+              "status": "Finished"
+            },
+            {
+              "pos": 14,
+              "number": "55",
+              "name": "Carlos Sainz",
+              "team": "Williams",
+              "make": null,
+              "cls": null,
+              "laps": "57",
+              "time": null,
+              "gap": "+25.512",
+              "interval": null,
+              "bestLap": "1:29.357",
+              "points": 0,
+              "status": "Lapped"
+            },
+            {
+              "pos": 15,
+              "number": "51",
+              "name": "Rafael Camara",
+              "team": "Haas F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "57",
+              "time": null,
+              "gap": "+27.573",
+              "interval": null,
+              "bestLap": "1:28.799",
+              "points": 0,
+              "status": "Lapped"
+            },
+            {
+              "pos": 16,
+              "number": "14",
+              "name": "Fernando Alonso",
+              "team": "Aston Martin",
+              "make": null,
+              "cls": null,
+              "laps": "57",
+              "time": null,
+              "gap": "+28.556",
+              "interval": null,
+              "bestLap": "1:29.172",
+              "points": 0,
+              "status": "Lapped"
+            },
+            {
+              "pos": 17,
+              "number": "23",
+              "name": "Alexander Albon",
+              "team": "Williams",
+              "make": null,
+              "cls": null,
+              "laps": "57",
+              "time": null,
+              "gap": "+29.295",
+              "interval": null,
+              "bestLap": "1:28.532",
+              "points": 0,
+              "status": "Lapped"
+            },
+            {
+              "pos": 18,
+              "number": "18",
+              "name": "Lance Stroll",
+              "team": "Aston Martin",
+              "make": null,
+              "cls": null,
+              "laps": "57",
+              "time": null,
+              "gap": "+47.508",
+              "interval": null,
+              "bestLap": "1:29.479",
+              "points": 0,
+              "status": "Lapped"
+            },
+            {
+              "pos": 19,
+              "number": "11",
+              "name": "Sergio Pérez",
+              "team": "Cadillac F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "56",
+              "time": null,
+              "gap": "+11.733",
+              "interval": null,
+              "bestLap": "1:30.157",
+              "points": 0,
+              "status": "Lapped"
+            },
+            {
+              "pos": 20,
+              "number": "5",
+              "name": "Gabriel Bortoleto",
+              "team": "Audi",
+              "make": null,
+              "cls": null,
+              "laps": "36",
+              "time": null,
+              "gap": null,
+              "interval": null,
+              "bestLap": "1:29.754",
+              "points": 0,
+              "status": "Retired"
+            },
+            {
+              "pos": 21,
+              "number": "77",
+              "name": "Valtteri Bottas",
+              "team": "Cadillac F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "23",
+              "time": null,
+              "gap": null,
+              "interval": null,
+              "bestLap": "1:31.568",
+              "points": 0,
+              "status": "Retired"
+            },
+            {
+              "pos": 22,
+              "number": "41",
+              "name": "Arvid Lindblad",
+              "team": "RB F1 Team",
+              "make": null,
+              "cls": null,
+              "laps": "0",
+              "time": null,
+              "gap": null,
+              "interval": null,
+              "bestLap": null,
+              "points": 0,
+              "status": "Retired"
+            }
+          ]
         }
       ]
     }
@@ -18353,7 +18684,7 @@
           "number": "12",
           "team": "Mercedes",
           "make": null,
-          "points": 427,
+          "points": 442,
           "wins": 10
         },
         {
@@ -18362,8 +18693,8 @@
           "number": "3",
           "team": "Red Bull",
           "make": null,
-          "points": 316,
-          "wins": 4
+          "points": 341,
+          "wins": 5
         },
         {
           "pos": 3,
@@ -18371,26 +18702,26 @@
           "number": "63",
           "team": "Mercedes",
           "make": null,
-          "points": 282,
+          "points": 294,
           "wins": 3
         },
         {
           "pos": 4,
-          "name": "Lewis Hamilton",
-          "number": "44",
-          "team": "Ferrari",
-          "make": null,
-          "points": 275,
-          "wins": 1
-        },
-        {
-          "pos": 5,
           "name": "Lando Norris",
           "number": "1",
           "team": "McLaren",
           "make": null,
-          "points": 274,
+          "points": 284,
           "wins": 3
+        },
+        {
+          "pos": 5,
+          "name": "Lewis Hamilton",
+          "number": "44",
+          "team": "Ferrari",
+          "make": null,
+          "points": 283,
+          "wins": 1
         },
         {
           "pos": 6,
@@ -18398,7 +18729,7 @@
           "number": "16",
           "team": "Ferrari",
           "make": null,
-          "points": 256,
+          "points": 262,
           "wins": 1
         },
         {
@@ -18407,7 +18738,7 @@
           "number": "81",
           "team": "McLaren",
           "make": null,
-          "points": 182,
+          "points": 200,
           "wins": 0
         },
         {
@@ -18416,7 +18747,7 @@
           "number": "6",
           "team": "Red Bull",
           "make": null,
-          "points": 126,
+          "points": 130,
           "wins": 0
         },
         {
@@ -18434,7 +18765,7 @@
           "number": "10",
           "team": "Alpine F1 Team",
           "make": null,
-          "points": 52,
+          "points": 54,
           "wins": 0
         },
         {
@@ -18461,7 +18792,7 @@
           "number": "87",
           "team": "Haas F1 Team",
           "make": null,
-          "points": 23,
+          "points": 24,
           "wins": 0
         },
         {
@@ -18585,7 +18916,7 @@
           "number": null,
           "team": null,
           "make": null,
-          "points": 709,
+          "points": 736,
           "wins": 13
         },
         {
@@ -18594,7 +18925,7 @@
           "number": null,
           "team": null,
           "make": null,
-          "points": 531,
+          "points": 545,
           "wins": 2
         },
         {
@@ -18603,8 +18934,8 @@
           "number": null,
           "team": null,
           "make": null,
-          "points": 456,
-          "wins": 4
+          "points": 485,
+          "wins": 5
         },
         {
           "pos": 4,
@@ -18612,7 +18943,7 @@
           "number": null,
           "team": null,
           "make": null,
-          "points": 456,
+          "points": 484,
           "wins": 3
         },
         {
@@ -18630,7 +18961,7 @@
           "number": null,
           "team": null,
           "make": null,
-          "points": 87,
+          "points": 89,
           "wins": 0
         },
         {
@@ -18639,7 +18970,7 @@
           "number": null,
           "team": null,
           "make": null,
-          "points": 31,
+          "points": 32,
           "wins": 0
         },
         {
