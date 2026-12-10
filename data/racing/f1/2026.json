@@ -4,7 +4,7 @@
   "shortName": "F1",
   "tier": "main",
   "season": 2026,
-  "syncedAt": "2026-12-10T20:32:35.549Z",
+  "syncedAt": "2026-12-10T22:32:35.055Z",
   "source": {
     "name": "Jolpica F1 API (Ergast successor)",
     "url": "https://api.jolpi.ca/"
@@ -17276,12 +17276,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:21.695",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:22.557 / 1:22.079 / 1:21.695",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 2,
@@ -17291,12 +17291,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:21.823",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:22.708 / 1:22.373 / 1:21.823",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 3,
@@ -17306,12 +17306,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:22.175",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:22.993 / 1:22.540 / 1:22.175",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 4,
@@ -17321,12 +17321,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:22.245",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.165 / 1:22.615 / 1:22.245",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 5,
@@ -17336,12 +17336,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:22.291",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:22.858 / 1:22.344 / 1:22.291",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 6,
@@ -17351,12 +17351,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:22.332",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:22.833 / 1:22.435 / 1:22.332",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 7,
@@ -17366,12 +17366,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:22.955",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.369 / 1:23.005 / 1:22.955",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 8,
@@ -17381,12 +17381,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.032",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.438 / 1:23.071 / 1:23.032",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 9,
@@ -17396,12 +17396,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.108",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.550 / 1:23.118 / 1:23.108",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 10,
@@ -17411,12 +17411,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.134",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:24.100 / 1:23.127 / 1:23.134",
               "points": null,
-              "status": null
+              "status": "Q3"
             },
             {
               "pos": 11,
@@ -17426,12 +17426,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.367",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.819 / 1:23.367",
               "points": null,
-              "status": null
+              "status": "Q2"
             },
             {
               "pos": 12,
@@ -17441,12 +17441,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.568",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.675 / 1:23.568",
               "points": null,
-              "status": null
+              "status": "Q2"
             },
             {
               "pos": 13,
@@ -17456,12 +17456,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.654",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.985 / 1:23.654",
               "points": null,
-              "status": null
+              "status": "Q2"
             },
             {
               "pos": 14,
@@ -17471,12 +17471,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.659",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:24.274 / 1:23.659",
               "points": null,
-              "status": null
+              "status": "Q2"
             },
             {
               "pos": 15,
@@ -17486,12 +17486,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.863",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:24.026 / 1:23.863",
               "points": null,
-              "status": null
+              "status": "Q2"
             },
             {
               "pos": 16,
@@ -17501,12 +17501,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:23.899",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:23.867 / 1:23.899",
               "points": null,
-              "status": null
+              "status": "Q2"
             },
             {
               "pos": 17,
@@ -17516,12 +17516,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:24.370",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:24.370",
               "points": null,
-              "status": null
+              "status": "Q1"
             },
             {
               "pos": 18,
@@ -17531,12 +17531,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:24.552",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:24.552",
               "points": null,
-              "status": null
+              "status": "Q1"
             },
             {
               "pos": 19,
@@ -17546,12 +17546,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:24.710",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:24.710",
               "points": null,
-              "status": null
+              "status": "Q1"
             },
             {
               "pos": 20,
@@ -17561,12 +17561,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:25.250",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:25.250",
               "points": null,
-              "status": null
+              "status": "Q1"
             },
             {
               "pos": 21,
@@ -17576,12 +17576,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:25.363",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:25.363",
               "points": null,
-              "status": null
+              "status": "Q1"
             },
             {
               "pos": 22,
@@ -17591,12 +17591,12 @@
               "make": null,
               "cls": null,
               "laps": null,
-              "time": null,
+              "time": "1:25.799",
               "gap": null,
               "interval": null,
-              "bestLap": null,
+              "bestLap": "1:25.799",
               "points": null,
-              "status": null
+              "status": "Q1"
             }
           ]
         },
