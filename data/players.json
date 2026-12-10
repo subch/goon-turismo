@@ -12,7 +12,7 @@
       "stats": {
         "dr_points": 15303,
         "dr_ratio": 0.26515,
-        "total_races": 56,
+        "total_races": 63,
         "victories": 7,
         "poles": 10,
         "fastest_laps": 7,
@@ -103,11 +103,11 @@
         "clean_races": 48,
         "collector_level": 90,
         "license": "Master B",
-        "garage_count": 743,
+        "garage_count": 749,
         "collection_progress": "98%",
-        "total_credits": 740237380,
-        "play_time_readable": "2,487h 19m",
-        "distance_km": "209,631.7"
+        "total_credits": 740265380,
+        "play_time_readable": "2,487h 58m",
+        "distance_km": "209,675.5"
       }
     }
   },
@@ -305,11 +305,11 @@
         "clean_races": 53,
         "collector_level": 90,
         "license": "Master S",
-        "garage_count": 507,
+        "garage_count": 514,
         "collection_progress": "100%",
-        "total_credits": 787601400,
-        "play_time_readable": "1,575h 48m",
-        "distance_km": "198,323.4"
+        "total_credits": 794305960,
+        "play_time_readable": "1,577h 14m",
+        "distance_km": "198,409.9"
       }
     }
   },
