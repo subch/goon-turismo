@@ -105,9 +105,9 @@
         "license": "Master B",
         "garage_count": 753,
         "collection_progress": "98%",
-        "total_credits": 740480380,
-        "play_time_readable": "2,489h 0m",
-        "distance_km": "209,694.2"
+        "total_credits": 740557380,
+        "play_time_readable": "2,491h 1m",
+        "distance_km": "209,816.2"
       }
     }
   },
@@ -293,7 +293,7 @@
     "gridstats": {
       "nickname": "rickiep00h",
       "dr": "C",
-      "sr": "S",
+      "sr": "A",
       "countryCode": "US",
       "stats": {
         "dr_points": 5731,

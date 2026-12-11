@@ -8385,19 +8385,35 @@
   },
   {
     "eventId": "tt-2026-12-03-tsukuba-circuit",
-    "psn": "devmotron",
-    "timeRaw": "1:06.169",
-    "timeMs": 66169,
+    "psn": "rickiep00h",
+    "timeRaw": "1:05.901",
+    "timeMs": 65901,
     "groupRank": 3,
-    "points": 65
+    "points": 70
   },
   {
     "eventId": "tt-2026-12-03-tsukuba-circuit",
-    "psn": "rickiep00h",
-    "timeRaw": "1:06.713",
-    "timeMs": 66713,
+    "psn": "devmotron",
+    "timeRaw": "1:06.169",
+    "timeMs": 66169,
     "groupRank": 4,
-    "points": 57
+    "points": 65
+  },
+  {
+    "eventId": "tt-2026-12-10-autumn-ring-mini",
+    "psn": "rickiep00h",
+    "timeRaw": "0:47.327",
+    "timeMs": 47327,
+    "groupRank": 1,
+    "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-10-autumn-ring-mini",
+    "psn": "devmotron",
+    "timeRaw": "0:48.752",
+    "timeMs": 48752,
+    "groupRank": 2,
+    "points": 70
   },
   {
     "eventId": "tt-2026-12-10-unknown-track",
