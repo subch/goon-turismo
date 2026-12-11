@@ -75,11 +75,11 @@
         "clean_races": 32,
         "collector_level": 90,
         "license": "Master S",
-        "garage_count": 376,
+        "garage_count": 384,
         "collection_progress": "88%",
-        "total_credits": 460253652,
-        "play_time_readable": "942h 35m",
-        "distance_km": "96,621.7"
+        "total_credits": 462253652,
+        "play_time_readable": "943h 10m",
+        "distance_km": "96,645.9"
       }
     }
   },
@@ -103,11 +103,11 @@
         "clean_races": 48,
         "collector_level": 90,
         "license": "Master B",
-        "garage_count": 749,
+        "garage_count": 753,
         "collection_progress": "98%",
-        "total_credits": 740265380,
-        "play_time_readable": "2,487h 58m",
-        "distance_km": "209,675.5"
+        "total_credits": 740480380,
+        "play_time_readable": "2,489h 0m",
+        "distance_km": "209,694.2"
       }
     }
   },
@@ -277,10 +277,10 @@
         "clean_races": 52,
         "collector_level": 90,
         "license": "Master S",
-        "garage_count": 747,
+        "garage_count": 754,
         "collection_progress": "100%",
-        "total_credits": 1080064495,
-        "play_time_readable": "1,941h 37m",
+        "total_credits": 1084064495,
+        "play_time_readable": "1,941h 43m",
         "distance_km": "270,152.2"
       }
     }
@@ -307,9 +307,9 @@
         "license": "Master S",
         "garage_count": 514,
         "collection_progress": "100%",
-        "total_credits": 794305960,
-        "play_time_readable": "1,577h 14m",
-        "distance_km": "198,409.9"
+        "total_credits": 794315960,
+        "play_time_readable": "1,578h 49m",
+        "distance_km": "198,549.3"
       }
     }
   },
