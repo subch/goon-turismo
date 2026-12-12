@@ -105,9 +105,9 @@
         "license": "Master B",
         "garage_count": 754,
         "collection_progress": "98%",
-        "total_credits": 740757380,
-        "play_time_readable": "2,492h 48m",
-        "distance_km": "209,961.2"
+        "total_credits": 740907480,
+        "play_time_readable": "2,494h 42m",
+        "distance_km": "210,106.7"
       }
     }
   },
@@ -296,9 +296,9 @@
       "sr": "S",
       "countryCode": "US",
       "stats": {
-        "dr_points": 6088,
-        "dr_ratio": 0.348,
-        "total_races": 863,
+        "dr_points": 6260,
+        "dr_ratio": 0.37667,
+        "total_races": 864,
         "victories": 24,
         "poles": 21,
         "fastest_laps": 20,
@@ -307,9 +307,9 @@
         "license": "Master S",
         "garage_count": 514,
         "collection_progress": "100%",
-        "total_credits": 794768760,
-        "play_time_readable": "1,583h 39m",
-        "distance_km": "198,967.9"
+        "total_credits": 794780260,
+        "play_time_readable": "1,584h 12m",
+        "distance_km": "199,011.3"
       }
     }
   },
