@@ -8401,19 +8401,27 @@
   },
   {
     "eventId": "tt-2026-12-10-autumn-ring-mini",
+    "psn": "empire_of_ravens",
+    "timeRaw": "0:46.561",
+    "timeMs": 46561,
+    "groupRank": 1,
+    "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-10-autumn-ring-mini",
     "psn": "rickiep00h",
     "timeRaw": "0:47.327",
     "timeMs": 47327,
-    "groupRank": 1,
-    "points": 100
+    "groupRank": 2,
+    "points": 84
   },
   {
     "eventId": "tt-2026-12-10-autumn-ring-mini",
     "psn": "devmotron",
     "timeRaw": "0:48.752",
     "timeMs": 48752,
-    "groupRank": 2,
-    "points": 70
+    "groupRank": 3,
+    "points": 53
   },
   {
     "eventId": "tt-2026-12-10-unknown-track",
