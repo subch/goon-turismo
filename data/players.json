@@ -66,20 +66,20 @@
       "sr": "S",
       "countryCode": "US",
       "stats": {
-        "dr_points": 15327,
-        "dr_ratio": 0.26635,
-        "total_races": 364,
+        "dr_points": 15819,
+        "dr_ratio": 0.29095,
+        "total_races": 365,
         "victories": 7,
         "poles": 1,
         "fastest_laps": 3,
         "clean_races": 32,
         "collector_level": 90,
         "license": "Master S",
-        "garage_count": 384,
-        "collection_progress": "88%",
-        "total_credits": 462306452,
-        "play_time_readable": "944h 21m",
-        "distance_km": "96,798.3"
+        "garage_count": 385,
+        "collection_progress": "89%",
+        "total_credits": 462382252,
+        "play_time_readable": "945h 27m",
+        "distance_km": "96,924.6"
       }
     }
   },
@@ -280,8 +280,8 @@
         "garage_count": 754,
         "collection_progress": "100%",
         "total_credits": 1084064495,
-        "play_time_readable": "1,941h 43m",
-        "distance_km": "270,152.2"
+        "play_time_readable": "1,942h 33m",
+        "distance_km": "270,201.8"
       }
     }
   },
@@ -296,20 +296,20 @@
       "sr": "S",
       "countryCode": "US",
       "stats": {
-        "dr_points": 6145,
-        "dr_ratio": 0.3575,
-        "total_races": 868,
-        "victories": 24,
+        "dr_points": 7412,
+        "dr_ratio": 0.56883,
+        "total_races": 871,
+        "victories": 25,
         "poles": 21,
         "fastest_laps": 21,
-        "clean_races": 54,
+        "clean_races": 55,
         "collector_level": 90,
         "license": "Master S",
         "garage_count": 514,
         "collection_progress": "100%",
-        "total_credits": 794829110,
-        "play_time_readable": "1,586h 23m",
-        "distance_km": "199,216.7"
+        "total_credits": 795178210,
+        "play_time_readable": "1,589h 28m",
+        "distance_km": "199,574.2"
       }
     }
   },
