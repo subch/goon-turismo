@@ -22,7 +22,7 @@
         "garage_count": 630,
         "collection_progress": "100%",
         "total_credits": 853654035,
-        "play_time_readable": "1,230h 57m",
+        "play_time_readable": "1,230h 56m",
         "distance_km": "154,760.5"
       }
     }
@@ -106,8 +106,8 @@
         "garage_count": 756,
         "collection_progress": "98%",
         "total_credits": 741280680,
-        "play_time_readable": "2,498h 30m",
-        "distance_km": "210,455.0"
+        "play_time_readable": "2,498h 35m",
+        "distance_km": "210,467.5"
       }
     }
   },
@@ -307,9 +307,9 @@
         "license": "Master S",
         "garage_count": 514,
         "collection_progress": "100%",
-        "total_credits": 796771110,
-        "play_time_readable": "1,594h 30m",
-        "distance_km": "200,181.4"
+        "total_credits": 796804110,
+        "play_time_readable": "1,594h 56m",
+        "distance_km": "200,250.8"
       }
     }
   },
