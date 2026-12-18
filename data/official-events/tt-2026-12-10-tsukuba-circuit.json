@@ -1,0 +1,10 @@
+{
+  "id": "tt-2026-12-10-tsukuba-circuit",
+  "source": "gridstats",
+  "seasonId": "autumn-2026",
+  "track": "Tsukuba Circuit",
+  "car": "Toyota GR86 Drift Car",
+  "classCode": "OnlineDrift_General_Title",
+  "startDate": "2026-12-10",
+  "endDate": "2026-12-24"
+}

@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-18T00:47:01.581Z",
-  "finishedAt": "2026-12-18T00:49:12.038Z",
+  "startedAt": "2026-12-18T06:00:01.895Z",
+  "finishedAt": "2026-12-18T06:02:11.593Z",
   "api": {
     "ran": true,
     "requests": 2,
@@ -15,16 +15,16 @@
     ],
     "quota": {
       "limit": "100",
-      "remaining": "98"
+      "remaining": "96"
     },
     "errors": []
   },
   "pages": {
     "playersScraped": 18,
     "playersTotal": 24,
-    "eventsTouched": 17,
+    "eventsTouched": 18,
     "eventsCreated": [
-      "tt-2026-12-11-autodromo-de-interlagos"
+      "tt-2026-12-10-tsukuba-circuit"
     ],
     "cutoffIso": "2026-10-01",
     "warnings": 7

@@ -8432,6 +8432,14 @@
     "points": 40
   },
   {
+    "eventId": "tt-2026-12-10-tsukuba-circuit",
+    "psn": "ashy_wenises",
+    "timeRaw": "-10,179",
+    "timeMs": null,
+    "groupRank": null,
+    "points": 0
+  },
+  {
     "eventId": "tt-2026-12-10-unknown-track",
     "psn": "rickiep00h",
     "timeRaw": "0:47.327",
@@ -8446,6 +8454,14 @@
     "timeMs": 93350,
     "groupRank": 1,
     "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-11-autodromo-de-interlagos",
+    "psn": "devmotron",
+    "timeRaw": "1:34.234",
+    "timeMs": 94234,
+    "groupRank": 2,
+    "points": 91
   },
   {
     "eventId": "winter-2024-autopolis-2024-02-14",
