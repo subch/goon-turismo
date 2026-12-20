@@ -63,12 +63,12 @@
     "gridstats": {
       "nickname": "O'Breezy",
       "dr": "B",
-      "sr": "S",
+      "sr": "A",
       "countryCode": "US",
       "stats": {
-        "dr_points": 15819,
-        "dr_ratio": 0.29095,
-        "total_races": 365,
+        "dr_points": 13873,
+        "dr_ratio": 0.19365,
+        "total_races": 370,
         "victories": 7,
         "poles": 1,
         "fastest_laps": 3,
@@ -77,9 +77,9 @@
         "license": "Master S",
         "garage_count": 385,
         "collection_progress": "89%",
-        "total_credits": 465021502,
-        "play_time_readable": "948h 51m",
-        "distance_km": "97,185.1"
+        "total_credits": 466182402,
+        "play_time_readable": "952h 39m",
+        "distance_km": "97,590.5"
       }
     }
   },
