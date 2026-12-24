@@ -8464,6 +8464,22 @@
     "points": 91
   },
   {
+    "eventId": "tt-2026-12-17-autodrome-lago-maggiore-full-course",
+    "psn": "bravemen84",
+    "timeRaw": "2:00.897",
+    "timeMs": 120897,
+    "groupRank": 1,
+    "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-23-24-heures-du-mans-racing-circuit",
+    "psn": "rickiep00h",
+    "timeRaw": "3:37.129",
+    "timeMs": 217129,
+    "groupRank": 1,
+    "points": 100
+  },
+  {
     "eventId": "winter-2024-autopolis-2024-02-14",
     "psn": "craigrackhaed",
     "timeRaw": "114.100",

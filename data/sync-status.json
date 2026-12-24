@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-24T06:47:02.128Z",
-  "finishedAt": "2026-12-24T06:48:15.192Z",
+  "startedAt": "2026-12-24T12:47:02.137Z",
+  "finishedAt": "2026-12-24T12:49:18.051Z",
   "api": {
     "ran": true,
     "requests": 2,
@@ -15,15 +15,18 @@
     ],
     "quota": {
       "limit": "100",
-      "remaining": "94"
+      "remaining": "92"
     },
     "errors": []
   },
   "pages": {
     "playersScraped": 18,
     "playersTotal": 24,
-    "eventsTouched": 18,
-    "eventsCreated": [],
+    "eventsTouched": 20,
+    "eventsCreated": [
+      "tt-2026-12-17-autodrome-lago-maggiore-full-course",
+      "tt-2026-12-23-24-heures-du-mans-racing-circuit"
+    ],
     "cutoffIso": "2026-10-01",
     "warnings": 7
   }
