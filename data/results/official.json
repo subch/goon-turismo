@@ -8464,12 +8464,52 @@
     "points": 91
   },
   {
+    "eventId": "tt-2026-12-15-nurburgring-nordschleife",
+    "psn": "bravemen84",
+    "timeRaw": "7:16.629",
+    "timeMs": 436629,
+    "groupRank": 1,
+    "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-15-nurburgring-nordschleife",
+    "psn": "devmotron",
+    "timeRaw": "7:18.050",
+    "timeMs": 438050,
+    "groupRank": 2,
+    "points": 97
+  },
+  {
+    "eventId": "tt-2026-12-15-nurburgring-nordschleife",
+    "psn": "rickiep00h",
+    "timeRaw": "7:18.736",
+    "timeMs": 438736,
+    "groupRank": 3,
+    "points": 95
+  },
+  {
     "eventId": "tt-2026-12-17-autodrome-lago-maggiore-full-course",
     "psn": "bravemen84",
     "timeRaw": "2:00.897",
     "timeMs": 120897,
     "groupRank": 1,
     "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-17-autodrome-lago-maggiore-full-course",
+    "psn": "rickiep00h",
+    "timeRaw": "2:03.244",
+    "timeMs": 123244,
+    "groupRank": 2,
+    "points": 81
+  },
+  {
+    "eventId": "tt-2026-12-17-autodrome-lago-maggiore-full-course",
+    "psn": "devmotron",
+    "timeRaw": "2:03.427",
+    "timeMs": 123427,
+    "groupRank": 3,
+    "points": 79
   },
   {
     "eventId": "tt-2026-12-23-24-heures-du-mans-racing-circuit",
