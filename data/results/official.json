@@ -8520,6 +8520,22 @@
     "points": 100
   },
   {
+    "eventId": "tt-2026-12-24-circuit-gilles-villeneuve",
+    "psn": "bravemen84",
+    "timeRaw": "1:41.518",
+    "timeMs": 101518,
+    "groupRank": 1,
+    "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-24-circuit-gilles-villeneuve",
+    "psn": "devmotron",
+    "timeRaw": "1:42.535",
+    "timeMs": 102535,
+    "groupRank": 2,
+    "points": 90
+  },
+  {
     "eventId": "winter-2024-autopolis-2024-02-14",
     "psn": "craigrackhaed",
     "timeRaw": "114.100",

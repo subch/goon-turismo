@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-31T00:47:02.101Z",
-  "finishedAt": "2026-12-31T00:50:44.875Z",
+  "startedAt": "2026-12-31T06:00:02.363Z",
+  "finishedAt": "2026-12-31T06:02:11.636Z",
   "api": {
     "ran": true,
     "requests": 2,
@@ -15,15 +15,17 @@
     ],
     "quota": {
       "limit": "100",
-      "remaining": "98"
+      "remaining": "96"
     },
     "errors": []
   },
   "pages": {
     "playersScraped": 18,
     "playersTotal": 24,
-    "eventsTouched": 21,
-    "eventsCreated": [],
+    "eventsTouched": 22,
+    "eventsCreated": [
+      "tt-2026-12-24-circuit-gilles-villeneuve"
+    ],
     "cutoffIso": "2026-10-01",
     "warnings": 7
   }
