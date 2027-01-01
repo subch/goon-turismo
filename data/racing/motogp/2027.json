@@ -1,0 +1,15 @@
+{
+  "series": "motogp",
+  "name": "MotoGP",
+  "shortName": "MotoGP",
+  "tier": "main",
+  "season": 2027,
+  "syncedAt": "2027-01-01T00:32:02.819Z",
+  "source": {
+    "name": "motogp.com results",
+    "url": "https://www.motogp.com/en/gp-results"
+  },
+  "classes": [],
+  "events": [],
+  "standings": []
+}

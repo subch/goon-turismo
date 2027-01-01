@@ -1,0 +1,33 @@
+{
+  "series": "f1",
+  "name": "Formula 1",
+  "shortName": "F1",
+  "tier": "main",
+  "season": 2027,
+  "syncedAt": "2027-01-01T00:32:07.858Z",
+  "source": {
+    "name": "Jolpica F1 API (Ergast successor)",
+    "url": "https://api.jolpi.ca/"
+  },
+  "classes": [
+    {
+      "id": "f1",
+      "name": "Formula 1"
+    }
+  ],
+  "events": [],
+  "standings": [
+    {
+      "classId": "f1",
+      "type": "drivers",
+      "name": "Drivers' Championship",
+      "rows": []
+    },
+    {
+      "classId": "f1",
+      "type": "constructors",
+      "name": "Constructors' Championship",
+      "rows": []
+    }
+  ]
+}

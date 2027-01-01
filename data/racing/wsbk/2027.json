@@ -1,0 +1,230 @@
+{
+  "series": "wsbk",
+  "name": "World Superbike",
+  "shortName": "WSBK",
+  "tier": "other",
+  "season": 2027,
+  "syncedAt": "2027-01-01T00:32:14.269Z",
+  "source": {
+    "name": "worldsbk.com results",
+    "url": "https://www.worldsbk.com/en/results"
+  },
+  "classes": [
+    {
+      "id": "sbk",
+      "name": "WorldSBK"
+    },
+    {
+      "id": "ssp",
+      "name": "WorldSSP"
+    }
+  ],
+  "events": [
+    {
+      "id": "aus",
+      "round": 1,
+      "name": "Australian Round",
+      "shortName": "Phillip Island",
+      "circuit": "Phillip Island Gran Prix Circuit",
+      "location": null,
+      "country": "AUS",
+      "dateStart": "2027-02-19",
+      "dateEnd": "2027-02-21",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/aus/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "por",
+      "round": 2,
+      "name": "Portuguese Round",
+      "shortName": "Portimao",
+      "circuit": "Autòdromo Internacional do Algarve",
+      "location": null,
+      "country": "POR",
+      "dateStart": "2027-03-19",
+      "dateEnd": "2027-03-21",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/por/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "val",
+      "round": 3,
+      "name": "Valencian Round",
+      "shortName": "Valencia",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": null,
+      "country": "ESP",
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/val/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "ned",
+      "round": 4,
+      "name": "Dutch Round",
+      "shortName": "Assen",
+      "circuit": "TT Circuit Assen",
+      "location": null,
+      "country": "NED",
+      "dateStart": "2027-04-16",
+      "dateEnd": "2027-04-18",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/ned/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "ara",
+      "round": 5,
+      "name": "Aragon Round",
+      "shortName": "Aragon",
+      "circuit": "MotorLand Aragon",
+      "location": null,
+      "country": "ESP",
+      "dateStart": "2027-05-21",
+      "dateEnd": "2027-05-23",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/ara/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "cze",
+      "round": 6,
+      "name": "Czech Round",
+      "shortName": "Most",
+      "circuit": "Autodrom Most",
+      "location": null,
+      "country": "CZE",
+      "dateStart": "2027-06-04",
+      "dateEnd": "2027-06-06",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/cze/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "ita",
+      "round": 7,
+      "name": "Emilia-Romagna Round",
+      "shortName": "Misano",
+      "circuit": "Misano Circuit Sic 58",
+      "location": null,
+      "country": "ITA",
+      "dateStart": "2027-06-18",
+      "dateEnd": "2027-06-20",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/ita/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "gbr",
+      "round": 8,
+      "name": "UK Round",
+      "shortName": "Donington",
+      "circuit": "Donington Park Circuit",
+      "location": null,
+      "country": "GBR",
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/gbr/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "fra",
+      "round": 9,
+      "name": "French Round",
+      "shortName": "Magny-Cours",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": null,
+      "country": "FRA",
+      "dateStart": "2027-09-03",
+      "dateEnd": "2027-09-05",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/fra/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "cre",
+      "round": 10,
+      "name": "Italian Round",
+      "shortName": "Cremona",
+      "circuit": "Cremona Circuit",
+      "location": null,
+      "country": "ITA",
+      "dateStart": "2027-09-24",
+      "dateEnd": "2027-09-26",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/cre/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "est",
+      "round": 11,
+      "name": "Estoril Round",
+      "shortName": "Estoril",
+      "circuit": "Circuito Estoril",
+      "location": null,
+      "country": "POR",
+      "dateStart": "2027-10-15",
+      "dateEnd": "2027-10-17",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/est/sbk/001",
+      "complete": false,
+      "sessions": []
+    },
+    {
+      "id": "sha",
+      "round": 12,
+      "name": "Chinese Round",
+      "shortName": "Shanghai",
+      "circuit": "Shanghai International Circuit",
+      "location": null,
+      "country": "CHN",
+      "dateStart": "2027-10-29",
+      "dateEnd": "2027-10-31",
+      "status": "upcoming",
+      "officialUrl": "https://www.worldsbk.com/en/results/2027/sha/sbk/001",
+      "complete": false,
+      "sessions": []
+    }
+  ],
+  "standings": [
+    {
+      "classId": "sbk",
+      "type": "riders",
+      "name": "WorldSBK Riders' Championship",
+      "rows": []
+    },
+    {
+      "classId": "sbk",
+      "type": "manufacturers",
+      "name": "WorldSBK Manufacturers' Championship",
+      "rows": []
+    },
+    {
+      "classId": "ssp",
+      "type": "riders",
+      "name": "WorldSSP Riders' Championship",
+      "rows": []
+    },
+    {
+      "classId": "ssp",
+      "type": "manufacturers",
+      "name": "WorldSSP Manufacturers' Championship",
+      "rows": []
+    }
+  ]
+}

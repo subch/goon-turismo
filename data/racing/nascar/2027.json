@@ -1,0 +1,2388 @@
+{
+  "series": "nascar",
+  "name": "NASCAR Cup Series",
+  "shortName": "NASCAR",
+  "tier": "other",
+  "season": 2027,
+  "syncedAt": "2027-01-01T00:32:18.350Z",
+  "source": {
+    "name": "nascar.com results",
+    "url": "https://www.nascar.com/results/"
+  },
+  "classes": [
+    {
+      "id": "cup",
+      "name": "Cup Series"
+    }
+  ],
+  "events": [
+    {
+      "id": "5697",
+      "round": null,
+      "test": true,
+      "name": "Wheatley Vodka Clash",
+      "shortName": "Daytona International Speedway",
+      "circuit": "Daytona International Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-02-13",
+      "dateEnd": "2027-02-13",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5697-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Wheatley Vodka Clash",
+          "startUtc": "2027-02-13T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5698",
+      "round": null,
+      "test": true,
+      "name": " Duel 1 at DAYTONA",
+      "shortName": "Daytona International Speedway",
+      "circuit": "Daytona International Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-02-18",
+      "dateEnd": "2027-02-18",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5698-race",
+          "classId": "cup",
+          "type": "race",
+          "name": " Duel 1 at DAYTONA",
+          "startUtc": "2027-02-18T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5699",
+      "round": null,
+      "test": true,
+      "name": "Duel 2 at DAYTONA",
+      "shortName": "Daytona International Speedway",
+      "circuit": "Daytona International Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-02-18",
+      "dateEnd": "2027-02-18",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5699-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Duel 2 at DAYTONA",
+          "startUtc": "2027-02-18T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5700",
+      "round": 1,
+      "name": "DAYTONA 500",
+      "shortName": "Daytona International Speedway",
+      "circuit": "Daytona International Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-02-21",
+      "dateEnd": "2027-02-21",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5700-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "DAYTONA 500",
+          "startUtc": "2027-02-21T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5701",
+      "round": 2,
+      "name": "NASCAR Cup Series Race at Atlanta",
+      "shortName": "Atlanta Motor Speedway",
+      "circuit": "Atlanta Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-02-28",
+      "dateEnd": "2027-02-28",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5701-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Atlanta",
+          "startUtc": "2027-02-28T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5702",
+      "round": 3,
+      "name": "NASCAR Cup Series Race at COTA",
+      "shortName": "Circuit of The Americas",
+      "circuit": "Circuit of The Americas",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-03-07",
+      "dateEnd": "2027-03-07",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5702-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at COTA",
+          "startUtc": "2027-03-07T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5703",
+      "round": 4,
+      "name": "Straight Talk Wireless 500",
+      "shortName": "Phoenix Raceway",
+      "circuit": "Phoenix Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-03-14",
+      "dateEnd": "2027-03-14",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5703-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Straight Talk Wireless 500",
+          "startUtc": "2027-03-14T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5704",
+      "round": 5,
+      "name": "Pennzoil 400",
+      "shortName": "Las Vegas Motor Speedway",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-03-21",
+      "dateEnd": "2027-03-21",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5704-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Pennzoil 400",
+          "startUtc": "2027-03-21T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5705",
+      "round": 6,
+      "name": "Goodyear 400",
+      "shortName": "Darlington Raceway",
+      "circuit": "Darlington Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-04-04",
+      "dateEnd": "2027-04-04",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5705-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Goodyear 400",
+          "startUtc": "2027-04-04T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5707",
+      "round": 7,
+      "name": "Food City 500",
+      "shortName": "Bristol Motor Speedway",
+      "circuit": "Bristol Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-04-11",
+      "dateEnd": "2027-04-11",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5707-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Food City 500",
+          "startUtc": "2027-04-11T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5706",
+      "round": 8,
+      "name": "NASCAR Cup Series Race at Martinsville",
+      "shortName": "Martinsville Speedway",
+      "circuit": "Martinsville Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-04-18",
+      "dateEnd": "2027-04-18",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5706-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Martinsville",
+          "startUtc": "2027-04-18T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5709",
+      "round": 9,
+      "name": "NSCAR Cup Series Race at Talladega",
+      "shortName": "Talladega Superspeedway",
+      "circuit": "Talladega Superspeedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-04-25",
+      "dateEnd": "2027-04-25",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5709-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NSCAR Cup Series Race at Talladega",
+          "startUtc": "2027-04-25T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5710",
+      "round": 10,
+      "name": "NASCAR Cup Series Race at Texas",
+      "shortName": "Texas Motor Speedway",
+      "circuit": "Texas Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-05-02",
+      "dateEnd": "2027-05-02",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5710-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Texas",
+          "startUtc": "2027-05-02T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5708",
+      "round": 11,
+      "name": "NASCAR Cup Series Race at Kansas",
+      "shortName": "Kansas Speedway",
+      "circuit": "Kansas Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-05-09",
+      "dateEnd": "2027-05-09",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5708-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Kansas",
+          "startUtc": "2027-05-09T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5712",
+      "round": 12,
+      "name": "ECOSAVE 400",
+      "shortName": "Dover Motor Speedway",
+      "circuit": "Dover Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-05-16",
+      "dateEnd": "2027-05-16",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5712-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "ECOSAVE 400",
+          "startUtc": "2027-05-16T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5721",
+      "round": null,
+      "test": true,
+      "name": "NASCAR Cup Series All-Star Race",
+      "shortName": "North Wilkesboro Speedway",
+      "circuit": "North Wilkesboro Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-05-23",
+      "dateEnd": "2027-05-23",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5721-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series All-Star Race",
+          "startUtc": "2027-05-23T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5713",
+      "round": 13,
+      "name": "Coca-Cola 600",
+      "shortName": "Charlotte Motor Speedway",
+      "circuit": "Charlotte Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-05-30",
+      "dateEnd": "2027-05-30",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5713-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Coca-Cola 600",
+          "startUtc": "2027-05-30T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5714",
+      "round": 14,
+      "name": "Cracker Barrel 400",
+      "shortName": "Nashville Superspeedway",
+      "circuit": "Nashville Superspeedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-06-06",
+      "dateEnd": "2027-06-06",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5714-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Cracker Barrel 400",
+          "startUtc": "2027-06-06T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5716",
+      "round": 15,
+      "name": "NASCAR Cup Series Race at Pocono",
+      "shortName": "Pocono Raceway",
+      "circuit": "Pocono Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-06-13",
+      "dateEnd": "2027-06-13",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5716-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Pocono",
+          "startUtc": "2027-06-13T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5715",
+      "round": 16,
+      "name": "Firekeepers Casino 400",
+      "shortName": "Michigan International Speedway",
+      "circuit": "Michigan International Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-06-20",
+      "dateEnd": "2027-06-20",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5715-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Firekeepers Casino 400",
+          "startUtc": "2027-06-20T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5719",
+      "round": 17,
+      "name": "eero 400",
+      "shortName": "Chicagoland Speedway",
+      "circuit": "Chicagoland Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-06-27",
+      "dateEnd": "2027-06-27",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5719-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "eero 400",
+          "startUtc": "2027-06-27T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5723",
+      "round": 18,
+      "name": "Iowa Corn 350 Powered by Ethanol",
+      "shortName": "Iowa Speedway",
+      "circuit": "Iowa Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-07-04",
+      "dateEnd": "2027-07-04",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5723-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Iowa Corn 350 Powered by Ethanol",
+          "startUtc": "2027-07-04T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5718",
+      "round": 19,
+      "name": "Toyota / Save Mart 350",
+      "shortName": "Sonoma Raceway",
+      "circuit": "Sonoma Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-07-11",
+      "dateEnd": "2027-07-11",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5718-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Toyota / Save Mart 350",
+          "startUtc": "2027-07-11T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5720",
+      "round": 20,
+      "name": "NASCAR Cup Series Race at Atlanta",
+      "shortName": "Atlanta Motor Speedway",
+      "circuit": "Atlanta Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-07-18",
+      "dateEnd": "2027-07-18",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5720-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Atlanta",
+          "startUtc": "2027-07-18T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5722",
+      "round": 21,
+      "name": "NASCAR Cup Series Race at Indianapolis",
+      "shortName": "Indianapolis Motor Speedway",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-07-25",
+      "dateEnd": "2027-07-25",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5722-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Indianapolis",
+          "startUtc": "2027-07-25T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5717",
+      "round": 22,
+      "name": "Anduril 250 Race the Base",
+      "shortName": "San Diego Street Course",
+      "circuit": "San Diego Street Course",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-08-01",
+      "dateEnd": "2027-08-01",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5717-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Anduril 250 Race the Base",
+          "startUtc": "2027-08-01T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5729",
+      "round": 23,
+      "name": "Bristol Night Race",
+      "shortName": "Bristol Motor Speedway",
+      "circuit": "Bristol Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-08-14",
+      "dateEnd": "2027-08-14",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5729-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Bristol Night Race",
+          "startUtc": "2027-08-14T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5728",
+      "round": 24,
+      "name": "NASCAR Cup Series Race at WWTR",
+      "shortName": "World Wide Technology Raceway",
+      "circuit": "World Wide Technology Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-08-22",
+      "dateEnd": "2027-08-22",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5728-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at WWTR",
+          "startUtc": "2027-08-22T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5726",
+      "round": 25,
+      "name": "Coke Zero Sugar 400",
+      "shortName": "Daytona International Speedway",
+      "circuit": "Daytona International Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-08-28",
+      "dateEnd": "2027-08-28",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5726-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Coke Zero Sugar 400",
+          "startUtc": "2027-08-28T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5727",
+      "round": 26,
+      "name": "Cook Out Southern 500",
+      "shortName": "Darlington Raceway",
+      "circuit": "Darlington Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-09-05",
+      "dateEnd": "2027-09-05",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "5727-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Cook Out Southern 500",
+          "startUtc": "2027-09-05T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5724",
+      "round": 27,
+      "name": "Cook Out 400",
+      "shortName": "Richmond Raceway",
+      "circuit": "Richmond Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-09-11",
+      "dateEnd": "2027-09-11",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5724-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Cook Out 400",
+          "startUtc": "2027-09-11T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5711",
+      "round": 28,
+      "name": "Busch Light at The Glen",
+      "shortName": "Watkins Glen International",
+      "circuit": "Watkins Glen International",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-09-19",
+      "dateEnd": "2027-09-19",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5711-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Busch Light at The Glen",
+          "startUtc": "2027-09-19T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5725",
+      "round": 29,
+      "name": "NASCAR Cup Series Race at New Hampshire",
+      "shortName": "New Hampshire Motor Speedway",
+      "circuit": "New Hampshire Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-09-26",
+      "dateEnd": "2027-09-26",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5725-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at New Hampshire",
+          "startUtc": "2027-09-26T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5730",
+      "round": 30,
+      "name": "Hollywood Casino 400",
+      "shortName": "Kansas Speedway",
+      "circuit": "Kansas Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-10-03",
+      "dateEnd": "2027-10-03",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5730-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Hollywood Casino 400",
+          "startUtc": "2027-10-03T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5731",
+      "round": 31,
+      "name": "South Point 400",
+      "shortName": "Las Vegas Motor Speedway",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-10-10",
+      "dateEnd": "2027-10-10",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5731-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "South Point 400",
+          "startUtc": "2027-10-10T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5732",
+      "round": 32,
+      "name": "Bank of America 400",
+      "shortName": "Charlotte Motor Speedway",
+      "circuit": "Charlotte Motor Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-10-17",
+      "dateEnd": "2027-10-17",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5732-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "Bank of America 400",
+          "startUtc": "2027-10-17T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5733",
+      "round": 33,
+      "name": "NASCAR Cup Series Race at Phoenix",
+      "shortName": "Phoenix Raceway",
+      "circuit": "Phoenix Raceway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-10-24",
+      "dateEnd": "2027-10-24",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5733-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Phoenix",
+          "startUtc": "2027-10-24T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5734",
+      "round": 34,
+      "name": "NASCAR Cup Series Race at Talladega",
+      "shortName": "Talladega Superspeedway",
+      "circuit": "Talladega Superspeedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-10-31",
+      "dateEnd": "2027-10-31",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5734-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Talladega",
+          "startUtc": "2027-10-31T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5735",
+      "round": 35,
+      "name": "NASCAR Cup Series Race at Martinsville",
+      "shortName": "Martinsville Speedway",
+      "circuit": "Martinsville Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-11-07",
+      "dateEnd": "2027-11-07",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5735-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Race at Martinsville",
+          "startUtc": "2027-11-07T04:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "5736",
+      "round": 36,
+      "name": "NASCAR Cup Series Championship Race",
+      "shortName": "Homestead-Miami Speedway",
+      "circuit": "Homestead-Miami Speedway",
+      "location": null,
+      "country": "USA",
+      "dateStart": "2027-11-14",
+      "dateEnd": "2027-11-14",
+      "status": "upcoming",
+      "officialUrl": "https://www.nascar.com/results/",
+      "complete": false,
+      "playoff": true,
+      "sessions": [
+        {
+          "id": "5736-race",
+          "classId": "cup",
+          "type": "race",
+          "name": "NASCAR Cup Series Championship Race",
+          "startUtc": "2027-11-14T05:00:00.000Z",
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    }
+  ],
+  "standings": [
+    {
+      "classId": "cup",
+      "type": "drivers",
+      "name": "Playoff standings (Chase for the Cup)",
+      "rows": [
+        {
+          "pos": 1,
+          "name": "Kyle Larson",
+          "number": "5",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2501,
+          "wins": 3,
+          "extra": {
+            "To leader": "—",
+            "Playoff pts": 0,
+            "Stage pts": 294,
+            "Seed": 1,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 2,
+          "name": "Christopher Bell",
+          "number": "20",
+          "team": null,
+          "make": "Toyota",
+          "points": 2452,
+          "wins": 1,
+          "extra": {
+            "To leader": "-49",
+            "Playoff pts": 0,
+            "Stage pts": 276,
+            "Seed": 2,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 3,
+          "name": "Denny Hamlin",
+          "number": "11",
+          "team": null,
+          "make": "Toyota",
+          "points": 2445,
+          "wins": 4,
+          "extra": {
+            "To leader": "-56",
+            "Playoff pts": 0,
+            "Stage pts": 279,
+            "Seed": 3,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 4,
+          "name": "Ryan Blaney",
+          "number": "12",
+          "team": null,
+          "make": "Ford",
+          "points": 2407,
+          "wins": 4,
+          "extra": {
+            "To leader": "-94",
+            "Playoff pts": 0,
+            "Stage pts": 305,
+            "Seed": 4,
+            "Playoff wins": 1,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 5,
+          "name": "Tyler Reddick",
+          "number": "45",
+          "team": null,
+          "make": "Toyota",
+          "points": 2397,
+          "wins": 6,
+          "extra": {
+            "To leader": "-104",
+            "Playoff pts": 0,
+            "Stage pts": 216,
+            "Seed": 5,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 6,
+          "name": "Chase Briscoe",
+          "number": "19",
+          "team": null,
+          "make": "Toyota",
+          "points": 2386,
+          "wins": 3,
+          "extra": {
+            "To leader": "-115",
+            "Playoff pts": 0,
+            "Stage pts": 241,
+            "Seed": 6,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 7,
+          "name": "Joey Logano",
+          "number": "22",
+          "team": null,
+          "make": "Ford",
+          "points": 2386,
+          "wins": 3,
+          "extra": {
+            "To leader": "-115",
+            "Playoff pts": 0,
+            "Stage pts": 226,
+            "Seed": 7,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 8,
+          "name": "William Byron",
+          "number": "24",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2344,
+          "wins": 1,
+          "extra": {
+            "To leader": "-157",
+            "Playoff pts": 0,
+            "Stage pts": 187,
+            "Seed": 8,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 9,
+          "name": "Ty Gibbs",
+          "number": "54",
+          "team": null,
+          "make": "Toyota",
+          "points": 2335,
+          "wins": 2,
+          "extra": {
+            "To leader": "-166",
+            "Playoff pts": 0,
+            "Stage pts": 248,
+            "Seed": 9,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 10,
+          "name": "Austin Cindric",
+          "number": "2",
+          "team": null,
+          "make": "Ford",
+          "points": 2306,
+          "wins": 0,
+          "extra": {
+            "To leader": "-195",
+            "Playoff pts": 0,
+            "Stage pts": 190,
+            "Seed": 10,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 11,
+          "name": "Bubba Wallace",
+          "number": "23",
+          "team": null,
+          "make": "Toyota",
+          "points": 2293,
+          "wins": 0,
+          "extra": {
+            "To leader": "-208",
+            "Playoff pts": 0,
+            "Stage pts": 163,
+            "Seed": 11,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 12,
+          "name": "Chase Elliott",
+          "number": "9",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2287,
+          "wins": 2,
+          "extra": {
+            "To leader": "-214",
+            "Playoff pts": 0,
+            "Stage pts": 128,
+            "Seed": 12,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 13,
+          "name": "Daniel Suárez",
+          "number": "7",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2243,
+          "wins": 1,
+          "extra": {
+            "To leader": "-258",
+            "Playoff pts": 0,
+            "Stage pts": 87,
+            "Seed": 13,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 14,
+          "name": "Carson Hocevar",
+          "number": "77",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2234,
+          "wins": 1,
+          "extra": {
+            "To leader": "-267",
+            "Playoff pts": 0,
+            "Stage pts": 138,
+            "Seed": 14,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 15,
+          "name": "Ryan Preece",
+          "number": "60",
+          "team": null,
+          "make": "Ford",
+          "points": 2226,
+          "wins": 1,
+          "extra": {
+            "To leader": "-275",
+            "Playoff pts": 0,
+            "Stage pts": 120,
+            "Seed": 15,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        },
+        {
+          "pos": 16,
+          "name": "Chris Buescher",
+          "number": "17",
+          "team": null,
+          "make": "Ford",
+          "points": 2212,
+          "wins": 0,
+          "extra": {
+            "To leader": "-289",
+            "Playoff pts": 0,
+            "Stage pts": 118,
+            "Seed": 16,
+            "Playoff wins": 0,
+            "Clinched": ""
+          }
+        }
+      ]
+    },
+    {
+      "classId": "cup",
+      "type": "drivers",
+      "name": "Season points (all drivers)",
+      "rows": [
+        {
+          "pos": 1,
+          "name": "Kyle Larson",
+          "number": "5",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2501,
+          "wins": 3,
+          "extra": {
+            "Stage pts": 294,
+            "Playoff pts": 0,
+            "Poles": 2,
+            "Top 5": 15,
+            "Top 10": 21,
+            "Laps led": 1238,
+            "DNF": 4
+          }
+        },
+        {
+          "pos": 2,
+          "name": "Christopher Bell",
+          "number": "20",
+          "team": null,
+          "make": "Toyota",
+          "points": 2452,
+          "wins": 1,
+          "extra": {
+            "Stage pts": 276,
+            "Playoff pts": 0,
+            "Poles": 1,
+            "Top 5": 16,
+            "Top 10": 20,
+            "Laps led": 841,
+            "DNF": 5
+          }
+        },
+        {
+          "pos": 3,
+          "name": "Denny Hamlin",
+          "number": "11",
+          "team": null,
+          "make": "Toyota",
+          "points": 2445,
+          "wins": 4,
+          "extra": {
+            "Stage pts": 279,
+            "Playoff pts": 0,
+            "Poles": 7,
+            "Top 5": 16,
+            "Top 10": 24,
+            "Laps led": 1120,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 4,
+          "name": "Ryan Blaney",
+          "number": "12",
+          "team": null,
+          "make": "Ford",
+          "points": 2407,
+          "wins": 4,
+          "extra": {
+            "Stage pts": 305,
+            "Playoff pts": 0,
+            "Poles": 6,
+            "Top 5": 12,
+            "Top 10": 23,
+            "Laps led": 1107,
+            "DNF": 6
+          }
+        },
+        {
+          "pos": 5,
+          "name": "Tyler Reddick",
+          "number": "45",
+          "team": null,
+          "make": "Toyota",
+          "points": 2397,
+          "wins": 6,
+          "extra": {
+            "Stage pts": 216,
+            "Playoff pts": 0,
+            "Poles": 8,
+            "Top 5": 15,
+            "Top 10": 21,
+            "Laps led": 595,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 6,
+          "name": "Chase Briscoe",
+          "number": "19",
+          "team": null,
+          "make": "Toyota",
+          "points": 2386,
+          "wins": 3,
+          "extra": {
+            "Stage pts": 241,
+            "Playoff pts": 0,
+            "Poles": 2,
+            "Top 5": 13,
+            "Top 10": 18,
+            "Laps led": 701,
+            "DNF": 8
+          }
+        },
+        {
+          "pos": 7,
+          "name": "Joey Logano",
+          "number": "22",
+          "team": null,
+          "make": "Ford",
+          "points": 2386,
+          "wins": 3,
+          "extra": {
+            "Stage pts": 226,
+            "Playoff pts": 0,
+            "Poles": 3,
+            "Top 5": 7,
+            "Top 10": 15,
+            "Laps led": 832,
+            "DNF": 4
+          }
+        },
+        {
+          "pos": 8,
+          "name": "William Byron",
+          "number": "24",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2344,
+          "wins": 1,
+          "extra": {
+            "Stage pts": 187,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 8,
+            "Top 10": 18,
+            "Laps led": 578,
+            "DNF": 5
+          }
+        },
+        {
+          "pos": 9,
+          "name": "Ty Gibbs",
+          "number": "54",
+          "team": null,
+          "make": "Toyota",
+          "points": 2335,
+          "wins": 2,
+          "extra": {
+            "Stage pts": 248,
+            "Playoff pts": 0,
+            "Poles": 1,
+            "Top 5": 13,
+            "Top 10": 20,
+            "Laps led": 446,
+            "DNF": 5
+          }
+        },
+        {
+          "pos": 10,
+          "name": "Austin Cindric",
+          "number": "2",
+          "team": null,
+          "make": "Ford",
+          "points": 2306,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 190,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 4,
+            "Top 10": 10,
+            "Laps led": 85,
+            "DNF": 5
+          }
+        },
+        {
+          "pos": 11,
+          "name": "Bubba Wallace",
+          "number": "23",
+          "team": null,
+          "make": "Toyota",
+          "points": 2293,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 163,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 5,
+            "Top 10": 17,
+            "Laps led": 317,
+            "DNF": 4
+          }
+        },
+        {
+          "pos": 12,
+          "name": "Chase Elliott",
+          "number": "9",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2287,
+          "wins": 2,
+          "extra": {
+            "Stage pts": 128,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 8,
+            "Top 10": 13,
+            "Laps led": 318,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 13,
+          "name": "Daniel Suárez",
+          "number": "7",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2243,
+          "wins": 1,
+          "extra": {
+            "Stage pts": 87,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 3,
+            "Top 10": 9,
+            "Laps led": 42,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 14,
+          "name": "Carson Hocevar",
+          "number": "77",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 2234,
+          "wins": 1,
+          "extra": {
+            "Stage pts": 138,
+            "Playoff pts": 0,
+            "Poles": 2,
+            "Top 5": 6,
+            "Top 10": 12,
+            "Laps led": 198,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 15,
+          "name": "Ryan Preece",
+          "number": "60",
+          "team": null,
+          "make": "Ford",
+          "points": 2226,
+          "wins": 1,
+          "extra": {
+            "Stage pts": 120,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 1,
+            "Top 10": 10,
+            "Laps led": 119,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 16,
+          "name": "Chris Buescher",
+          "number": "17",
+          "team": null,
+          "make": "Ford",
+          "points": 2212,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 118,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 2,
+            "Top 10": 11,
+            "Laps led": 134,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 17,
+          "name": "Shane Van Gisbergen",
+          "number": "97",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 774,
+          "wins": 2,
+          "extra": {
+            "Stage pts": 78,
+            "Playoff pts": 0,
+            "Poles": 2,
+            "Top 5": 6,
+            "Top 10": 10,
+            "Laps led": 270,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 18,
+          "name": "Ross Chastain",
+          "number": "1",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 752,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 89,
+            "Playoff pts": 0,
+            "Poles": 1,
+            "Top 5": 3,
+            "Top 10": 8,
+            "Laps led": 141,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 19,
+          "name": "Brad Keselowski",
+          "number": "6",
+          "team": null,
+          "make": "Ford",
+          "points": 723,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 76,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 2,
+            "Top 10": 6,
+            "Laps led": 244,
+            "DNF": 4
+          }
+        },
+        {
+          "pos": 20,
+          "name": "Michael McDowell",
+          "number": "71",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 691,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 38,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 3,
+            "Top 10": 8,
+            "Laps led": 24,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 21,
+          "name": "Todd Gilliland",
+          "number": "34",
+          "team": null,
+          "make": "Ford",
+          "points": 656,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 55,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 3,
+            "Laps led": 27,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 22,
+          "name": "Josh Berry",
+          "number": "21",
+          "team": null,
+          "make": "Ford",
+          "points": 651,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 89,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 4,
+            "Top 10": 11,
+            "Laps led": 102,
+            "DNF": 5
+          }
+        },
+        {
+          "pos": 23,
+          "name": "Erik Jones",
+          "number": "43",
+          "team": null,
+          "make": "Toyota",
+          "points": 643,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 52,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 2,
+            "Top 10": 5,
+            "Laps led": 23,
+            "DNF": 4
+          }
+        },
+        {
+          "pos": 24,
+          "name": "Austin Dillon",
+          "number": "3",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 607,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 17,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 6,
+            "Laps led": 5,
+            "DNF": 5
+          }
+        },
+        {
+          "pos": 25,
+          "name": "AJ Allmendinger",
+          "number": "16",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 606,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 56,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 1,
+            "Top 10": 4,
+            "Laps led": 9,
+            "DNF": 4
+          }
+        },
+        {
+          "pos": 26,
+          "name": "Alex Bowman",
+          "number": "48",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 594,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 41,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 4,
+            "Top 10": 8,
+            "Laps led": 0,
+            "DNF": 6
+          }
+        },
+        {
+          "pos": 27,
+          "name": "Zane Smith",
+          "number": "38",
+          "team": null,
+          "make": "Ford",
+          "points": 584,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 35,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 2,
+            "Top 10": 6,
+            "Laps led": 77,
+            "DNF": 5
+          }
+        },
+        {
+          "pos": 28,
+          "name": "Ricky Stenhouse Jr.",
+          "number": "47",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 527,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 33,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 4,
+            "Top 10": 5,
+            "Laps led": 16,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 29,
+          "name": "John H. Nemechek",
+          "number": "42",
+          "team": null,
+          "make": "Toyota",
+          "points": 517,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 24,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 1,
+            "Top 10": 2,
+            "Laps led": 64,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 30,
+          "name": "Riley Herbst",
+          "number": "35",
+          "team": null,
+          "make": "Toyota",
+          "points": 495,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 37,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 3,
+            "Laps led": 7,
+            "DNF": 7
+          }
+        },
+        {
+          "pos": 31,
+          "name": "Noah Gragson",
+          "number": "4",
+          "team": null,
+          "make": "Ford",
+          "points": 486,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 4,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 3,
+            "Laps led": 2,
+            "DNF": 6
+          }
+        },
+        {
+          "pos": 32,
+          "name": "Cole Custer",
+          "number": "41",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 450,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 3,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 1,
+            "Top 10": 2,
+            "Laps led": 3,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 33,
+          "name": "Connor Zilisch",
+          "number": "88",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 410,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 17,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 2,
+            "Laps led": 9,
+            "DNF": 10
+          }
+        },
+        {
+          "pos": 34,
+          "name": "Ty Dillon",
+          "number": "10",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 395,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 3,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 35,
+          "name": "Cody Ware",
+          "number": "51",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 264,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 4,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 19,
+            "DNF": 4
+          }
+        },
+        {
+          "pos": 36,
+          "name": "Kyle Busch",
+          "number": "8",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 217,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 22,
+            "Playoff pts": 0,
+            "Poles": 1,
+            "Top 5": 0,
+            "Top 10": 2,
+            "Laps led": 19,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 37,
+          "name": "Casey Mears",
+          "number": "62",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 15,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 38,
+          "name": "Kevin Magnussen",
+          "number": "91",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 11,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 39,
+          "name": "Jimmie Johnson",
+          "number": "84",
+          "team": null,
+          "make": "Toyota",
+          "points": 9,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 40,
+          "name": "Katherine Legge",
+          "number": "78",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 8,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 41,
+          "name": "BJ McLeod",
+          "number": "44",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 8,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 42,
+          "name": "Corey Heim",
+          "number": "67",
+          "team": null,
+          "make": "Toyota",
+          "points": 0,
+          "wins": 2,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 3,
+            "Top 10": 4,
+            "Laps led": 141,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 43,
+          "name": "Harrison Burton",
+          "number": "35",
+          "team": null,
+          "make": "Toyota",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 44,
+          "name": "Austin Hill",
+          "number": "33",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 34,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 45,
+          "name": "J.J. Yeley",
+          "number": "44",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 4,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 46,
+          "name": "Joey Gase",
+          "number": "44",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 47,
+          "name": "Justin Haley",
+          "number": "77",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 48,
+          "name": "Justin Allgaier",
+          "number": "48",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 3,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 49,
+          "name": "Gray Gaulding",
+          "number": "66",
+          "team": null,
+          "make": "Ford",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 5,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 50,
+          "name": "Daniel Dye",
+          "number": "78",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 1,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 51,
+          "name": "Jesse Love",
+          "number": "33",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 52,
+          "name": "Chad Finchum",
+          "number": "66",
+          "team": null,
+          "make": "Ford",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 8,
+            "DNF": 3
+          }
+        },
+        {
+          "pos": 53,
+          "name": "Anthony Alfredo",
+          "number": "48",
+          "team": null,
+          "make": "Chevrolet",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 1
+          }
+        },
+        {
+          "pos": 54,
+          "name": "Josh Bilicki",
+          "number": "66",
+          "team": null,
+          "make": "Ford",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 55,
+          "name": "Timmy Hill",
+          "number": "66",
+          "team": null,
+          "make": "Ford",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 2
+          }
+        },
+        {
+          "pos": 56,
+          "name": "Corey LaJoie",
+          "number": "99",
+          "team": null,
+          "make": "Ford",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        },
+        {
+          "pos": 57,
+          "name": "Chandler Smith",
+          "number": "36",
+          "team": null,
+          "make": "Ford",
+          "points": 0,
+          "wins": 0,
+          "extra": {
+            "Stage pts": 0,
+            "Playoff pts": 0,
+            "Poles": 0,
+            "Top 5": 0,
+            "Top 10": 0,
+            "Laps led": 0,
+            "DNF": 0
+          }
+        }
+      ]
+    }
+  ]
+}

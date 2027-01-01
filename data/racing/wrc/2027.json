@@ -1,0 +1,418 @@
+{
+  "series": "wrc",
+  "name": "World Rally Championship",
+  "shortName": "WRC",
+  "tier": "other",
+  "season": 2027,
+  "syncedAt": "2027-01-01T00:32:17.470Z",
+  "source": {
+    "name": "wrc.com results",
+    "url": "https://www.wrc.com/en/results-and-standings"
+  },
+  "classes": [
+    {
+      "id": "wrc",
+      "name": "WRC"
+    }
+  ],
+  "events": [
+    {
+      "id": "monte",
+      "round": 1,
+      "name": "Rallye Monte-Carlo",
+      "shortName": "Monte-Carlo",
+      "circuit": null,
+      "location": "Monaco",
+      "country": "Monaco",
+      "dateStart": "2027-01-21",
+      "dateEnd": "2027-01-24",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "monte-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "sweden",
+      "round": 2,
+      "name": "Rally Sweden",
+      "shortName": "Sweden",
+      "circuit": null,
+      "location": "Umeå",
+      "country": "Sweden",
+      "dateStart": "2027-02-18",
+      "dateEnd": "2027-02-21",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "sweden-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "kenya",
+      "round": 3,
+      "name": "Safari Rally Kenya",
+      "shortName": "Safari Rally Kenya",
+      "circuit": null,
+      "location": "Naivasha",
+      "country": "Kenya",
+      "dateStart": "2027-03-18",
+      "dateEnd": "2027-03-21",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "kenya-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "croatia",
+      "round": 4,
+      "name": "Croatia Rally",
+      "shortName": "Croatia Rally",
+      "circuit": null,
+      "location": "TBC",
+      "country": "Croatia",
+      "dateStart": "2027-04-08",
+      "dateEnd": "2027-04-11",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "croatia-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "canarias",
+      "round": 5,
+      "name": "Rally Islas Canarias",
+      "shortName": "Islas Canarias",
+      "circuit": null,
+      "location": "Las Palmas de Gran Canaria",
+      "country": "Spain",
+      "dateStart": "2027-05-06",
+      "dateEnd": "2027-05-09",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "canarias-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "-japan",
+      "round": 6,
+      "name": "FORUM8 Rally Japan",
+      "shortName": "FORUM8 Rally Japan",
+      "circuit": null,
+      "location": "Toyota City",
+      "country": "Japan",
+      "dateStart": "2027-06-03",
+      "dateEnd": "2027-06-06",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "-japan-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "greece",
+      "round": 7,
+      "name": "EKO Acropolis Rally Greece",
+      "shortName": "EKO Acropolis Rally Greece",
+      "circuit": null,
+      "location": "Loutraki",
+      "country": "Greece",
+      "dateStart": "2027-06-24",
+      "dateEnd": "2027-06-27",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "greece-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "round": 8,
+      "name": "Rally d'Italia",
+      "shortName": "d'Italia",
+      "circuit": null,
+      "location": "Rome",
+      "country": "Italy",
+      "dateStart": "2027-07-08",
+      "dateEnd": "2027-07-11",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "italy-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "estonia",
+      "round": 9,
+      "name": "Delfi Rally Estonia",
+      "shortName": "Delfi Rally Estonia",
+      "circuit": null,
+      "location": "Tartu",
+      "country": "Estonia",
+      "dateStart": "2027-07-22",
+      "dateEnd": "2027-07-25",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "estonia-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "finland",
+      "round": 10,
+      "name": "Secto Rally Finland",
+      "shortName": "Secto Rally Finland",
+      "circuit": null,
+      "location": "Jyväskylä",
+      "country": "Finland",
+      "dateStart": "2027-07-29",
+      "dateEnd": "2027-08-01",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "finland-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "usa",
+      "round": 11,
+      "name": "Rally US",
+      "shortName": "US",
+      "circuit": null,
+      "location": "TBC",
+      "country": "United States of America",
+      "dateStart": "2027-08-26",
+      "dateEnd": "2027-08-29",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "usa-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "scotland",
+      "round": 12,
+      "name": "Rally Scotland",
+      "shortName": "Scotland",
+      "circuit": null,
+      "location": "Aberdeen",
+      "country": "United Kingdom",
+      "dateStart": "2027-09-30",
+      "dateEnd": "2027-10-03",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "scotland-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "paraguay",
+      "round": 13,
+      "name": "ueno Rally del Paraguay",
+      "shortName": "ueno Rally del Paraguay",
+      "circuit": null,
+      "location": "Encarnación",
+      "country": "Paraguay",
+      "dateStart": "2027-10-21",
+      "dateEnd": "2027-10-24",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "paraguay-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "chile",
+      "round": 14,
+      "name": "Rally Chile Biobío",
+      "shortName": "Chile Biobío",
+      "circuit": null,
+      "location": "Concepción",
+      "country": "Chile",
+      "dateStart": "2027-11-04",
+      "dateEnd": "2027-11-07",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "chile-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    },
+    {
+      "id": "saudi",
+      "round": 15,
+      "name": "Rally Saudi Arabia",
+      "shortName": "Saudi Arabia",
+      "circuit": null,
+      "location": "Jeddah",
+      "country": "Saudi Arabia",
+      "dateStart": "2027-11-25",
+      "dateEnd": "2027-11-28",
+      "status": "upcoming",
+      "officialUrl": "https://www.wrc.com/en/results-and-standings",
+      "complete": false,
+      "sessions": [
+        {
+          "id": "saudi-overall",
+          "classId": "wrc",
+          "type": "race",
+          "name": "Overall classification",
+          "startUtc": null,
+          "endUtc": null,
+          "status": "upcoming",
+          "results": null
+        }
+      ]
+    }
+  ],
+  "standings": [
+    {
+      "classId": "wrc",
+      "type": "drivers",
+      "name": "WRC2 Drivers' Championship",
+      "rows": []
+    }
+  ]
+}

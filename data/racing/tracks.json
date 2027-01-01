@@ -1,6 +1,31 @@
 {
-  "syncedAt": "2026-12-31T22:33:14.412Z",
+  "syncedAt": "2027-01-01T00:32:32.865Z",
   "tracks": [
+    {
+      "slug": "1999-grand-prix-motorcycle-racing-season",
+      "name": "1999 Grand Prix motorcycle racing season",
+      "aliases": [
+        {
+          "series": "wsbk",
+          "name": "Phillip Island Gran Prix Circuit"
+        }
+      ],
+      "wikiTitle": "1999 Grand Prix motorcycle racing season",
+      "wikiUrl": "https://en.wikipedia.org/wiki/1999_Grand_Prix_motorcycle_racing_season",
+      "location": null,
+      "country": null,
+      "coordinates": null,
+      "lengthKm": null,
+      "lengthMi": null,
+      "turns": null,
+      "opened": null,
+      "capacity": null,
+      "surface": null,
+      "elevation": null,
+      "layouts": null,
+      "fetchedAt": "2027-01-01T00:32:31.216Z",
+      "layout": null
+    },
     {
       "slug": "albert-park-circuit",
       "name": "Albert Park Circuit",
@@ -57,6 +82,10 @@
         {
           "series": "f1",
           "name": "Autódromo Internacional do Algarve"
+        },
+        {
+          "series": "wsbk",
+          "name": "Autòdromo Internacional do Algarve"
         }
       ],
       "wikiTitle": "Algarve International Circuit",
@@ -908,7 +937,7 @@
       "surface": "Tarmac",
       "elevation": null,
       "layouts": "Circuit des 24 Heures du Mans (2018–present)",
-      "fetchedAt": "2026-12-31T22:33:13.019Z",
+      "fetchedAt": "2027-01-01T00:32:25.371Z",
       "layout": {
         "kind": "wikimedia",
         "file": "Bugatti Circuit.svg",
@@ -1180,6 +1209,10 @@
       "aliases": [
         {
           "series": "motogp",
+          "name": "Circuit Ricardo Tormo"
+        },
+        {
+          "series": "wsbk",
           "name": "Circuit Ricardo Tormo"
         }
       ],
@@ -1774,7 +1807,7 @@
       "surface": null,
       "elevation": null,
       "layouts": null,
-      "fetchedAt": "2026-12-31T22:33:10.944Z",
+      "fetchedAt": "2027-01-01T00:32:23.901Z",
       "layout": {
         "kind": "wikimedia",
         "file": "London Docks and ExCel Layout 2022.svg",
@@ -3711,6 +3744,10 @@
         },
         {
           "series": "formulae",
+          "name": "Shanghai International Circuit"
+        },
+        {
+          "series": "wsbk",
           "name": "Shanghai International Circuit"
         }
       ],
