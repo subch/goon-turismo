@@ -8513,11 +8513,19 @@
   },
   {
     "eventId": "tt-2026-12-23-24-heures-du-mans-racing-circuit",
+    "psn": "devmotron",
+    "timeRaw": "3:35.459",
+    "timeMs": 215459,
+    "groupRank": 1,
+    "points": 100
+  },
+  {
+    "eventId": "tt-2026-12-23-24-heures-du-mans-racing-circuit",
     "psn": "rickiep00h",
     "timeRaw": "3:37.129",
     "timeMs": 217129,
-    "groupRank": 1,
-    "points": 100
+    "groupRank": 2,
+    "points": 92
   },
   {
     "eventId": "tt-2026-12-24-circuit-gilles-villeneuve",
